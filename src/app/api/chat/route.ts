@@ -58,7 +58,7 @@ function localUnavailableReply() {
   return NextResponse.json(
     {
       error:
-        "Please state what you want to know clearly. I can help with GIIT services, hub locations, funding, classes, hiring, co-founder matching, marketplace details, events, and community.",
+        "Please state what you want help with clearly. You can ask me about GIIT services, hub locations, funding and demo days, classes and video rooms, hiring and talent, the marketplace, co-founder matching, or contact information.",
       mode: "unavailable",
       sources: [],
     },
