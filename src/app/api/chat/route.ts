@@ -58,7 +58,7 @@ function localUnavailableReply() {
   return NextResponse.json(
     {
       error:
-        "I can answer GIIT site questions right now, but general AI advice is not configured yet.",
+        "Please state what you want to know clearly. I can help with GIIT services, hub locations, funding, classes, hiring, co-founder matching, marketplace details, events, and community.",
       mode: "unavailable",
       sources: [],
     },
