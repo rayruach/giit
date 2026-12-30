@@ -235,7 +235,6 @@ dialog form button{justify-self:start}
 .page-hero{position:relative;min-height:360px;width:100vw;margin:0 0 48px calc(50% - 50vw);padding:48px max(32px,calc((100vw - 1240px)/2));display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden;border:0;border-radius:0;background-image:linear-gradient(90deg,rgba(5,27,58,.94) 0%,rgba(5,27,58,.78) 48%,rgba(5,27,58,.22) 100%),url('/hero-founders.jpg');background-position:center;background-size:cover;color:#fff;box-shadow:none}
 .page-hero h1{position:relative;max-width:760px;font-size:clamp(30px,5vw,56px);color:#fff}
 .page-hero p{position:relative;color:#f1f5fa;max-width:58ch;margin-top:14px;font-size:17px;line-height:1.6}
-.page-hero-eyebrow{position:relative;margin:0 0 10px;color:#cfe1f7;font-size:11px;font-weight:800;line-height:1.4;letter-spacing:.12em;text-transform:uppercase}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-top:10px}
 .cards .tile{grid-column:auto}
 .cards h3{font-size:20px}
