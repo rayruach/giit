@@ -779,6 +779,140 @@ textarea{
   }
 }
 
+/* Final component polish */
+:root{
+  --control-height:44px;
+  --card-border:#100c2e14;
+}
+
+.tile,
+.mv-card,
+.pillar,
+.founder-wrap,
+.about-cta,
+.video-join-card,
+.video-join-info,
+.admin-create-card,
+.admin-class-card,
+.hire-directory-controls,
+.hire-profile-card{
+  border-color:var(--card-border);
+}
+
+input,
+select,
+textarea,
+.hire-form input,
+.hire-form select,
+.hire-form textarea,
+.account-form input,
+.video-join-form input,
+.video-join-form select,
+.admin-create-form input,
+.admin-enroll-form input,
+.update-author-filter select{
+  min-height:var(--control-height);
+  border:1px solid #100c2e24;
+  border-radius:var(--radius-control);
+  background:var(--card);
+  box-shadow:0 1px 2px #100c2e08;
+}
+
+input:hover,
+select:hover,
+textarea:hover{
+  border-color:#100c2e3d;
+}
+
+input:focus,
+select:focus,
+textarea:focus{
+  border-color:#094886;
+  box-shadow:var(--focus-ring);
+  outline:none;
+}
+
+input::placeholder,
+textarea::placeholder{
+  color:#716d87;
+  opacity:1;
+}
+
+.tile,
+.pillar,
+.mv-card,
+.hire-profile-card,
+.admin-class-card{
+  transition:border-color .18s ease,box-shadow .18s ease,transform .18s ease;
+}
+
+.tile:hover,
+.pillar:hover,
+.hire-profile-card:hover,
+.admin-class-card:hover{
+  border-color:#09488655;
+  box-shadow:var(--shadow-hover);
+  transform:translateY(-2px);
+}
+
+.section-summary,
+.page-hero p,
+.about-page-hero p,
+.video-page-heading>div>p,
+.hire-hero>p:last-child{
+  color:var(--mute);
+}
+
+.page-hero p,
+.about-page-hero p,
+.video-page-heading>div>p,
+.hire-hero>p:last-child{
+  color:#f1f5fa;
+}
+
+.btn,
+.btn.ghost{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  min-height:44px;
+  line-height:1.2;
+}
+
+.btn.ghost{
+  border:1px solid #100c2e24;
+  background:var(--card);
+  color:var(--ink);
+}
+
+.btn.ghost:hover{
+  border-color:#094886;
+  color:#094886;
+}
+
+@media(max-width:760px){
+  .tile:hover,
+  .pillar:hover,
+  .hire-profile-card:hover,
+  .admin-class-card:hover{
+    transform:none;
+  }
+
+  input,
+  select,
+  textarea,
+  .hire-form input,
+  .hire-form select,
+  .hire-form textarea,
+  .account-form input,
+  .video-join-form input,
+  .video-join-form select,
+  .admin-create-form input,
+  .admin-enroll-form input{
+    font-size:16px;
+  }
+}
+
 @media(prefers-reduced-motion:reduce){
   *,
   *::before,
