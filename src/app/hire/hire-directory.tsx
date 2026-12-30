@@ -154,7 +154,6 @@ export function HireDirectory() {
   return (
     <main className="w hire-page">
       <section className="page-hero hire-hero">
-        <p className="hire-eyebrow">Talent from the GIIT Lab ecosystem</p>
         <h1>Hire talent from the GIIT Lab ecosystem</h1>
         <p>Search profiles by category or skill.</p>
       </section>
