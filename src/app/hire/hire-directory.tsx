@@ -1,7 +1,6 @@
 "use client";
 
 import { useEffect, useRef, useState, type FormEvent } from "react";
-import Link from "next/link";
 import Image from "next/image";
 
 const serviceCategories = [
@@ -324,9 +323,12 @@ export function HireDirectory() {
               <div className="hire-skill-tags" aria-label="Example skills">
                 {profile.skills.map((skill) => <span className="skill-tag" key={skill}>{skill}</span>)}
               </div>
-              <Link className="hire-profile-contact" href="/contact">
-                Ask GIIT about hiring this service
-              </Link>
+              <a
+                className="hire-profile-contact"
+                href={`mailto:admin@giit.ng?subject=${encodeURIComponent(`Hiring inquiry: ${profile.role}`)}`}
+              >
+                Email GIIT about this service
+              </a>
             </article>
           ))}
           {!visibleProfiles.length && (

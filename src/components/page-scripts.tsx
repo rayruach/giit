@@ -10,6 +10,7 @@ type PageScriptsProps = {
 export function PageScripts({ fileName, scripts }: PageScriptsProps) {
   useEffect(() => {
     const forms = [...document.querySelectorAll<HTMLFormElement>("form.demo")];
+    const injectedScripts: HTMLScriptElement[] = [];
     const previewSubmit = (event: SubmitEvent) => {
       event.preventDefault();
       const form = event.currentTarget as HTMLFormElement;
@@ -26,10 +27,17 @@ export function PageScripts({ fileName, scripts }: PageScriptsProps) {
         const script = document.createElement("script");
         script.textContent = `(() => {\n${source}\n})();`;
         document.body.appendChild(script);
+        injectedScripts.push(script);
       }
     }
 
-    return () => forms.forEach((form) => form.removeEventListener("submit", previewSubmit));
+    return () => {
+      forms.forEach((form) => form.removeEventListener("submit", previewSubmit));
+      injectedScripts.forEach((script) => script.remove());
+      if (document.body.dataset.pageScripts === fileName) {
+        delete document.body.dataset.pageScripts;
+      }
+    };
   }, [fileName, scripts]);
 
   return null;

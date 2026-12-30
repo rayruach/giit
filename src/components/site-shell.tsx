@@ -201,14 +201,42 @@ function SiteFooter() {
   );
 }
 
+function isObjectRecord(value: unknown): value is Record<string, unknown> {
+  return typeof value === "object" && value !== null;
+}
+
+function isSupportChatResponse(
+  value: unknown,
+): value is { reply: string; sources?: unknown } {
+  return (
+    isObjectRecord(value) &&
+    typeof value.reply === "string"
+  );
+}
+
 function SupportChat() {
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
   const [value, setValue] = useState("");
-  const [messages, setMessages] = useState([
-    { text: "Hi there! How can we help you today?", fromUser: false },
+  const [isSending, setIsSending] = useState(false);
+  const [messages, setMessages] = useState<{
+    text: string;
+    fromUser: boolean;
+    sources?: { title: string; path: string }[];
+  }[]>([
+    { text: "Hi! Ask me about GIIT's programs, services, locations, or contact details.", fromUser: false },
   ]);
+  const messagesContainerRef = useRef<HTMLDivElement>(null);
   const [showTop, setShowTop] = useState(false);
+
+  useEffect(() => {
+    const container = messagesContainerRef.current;
+    if (!open || !container) return;
+    container.scrollTo({
+      top: container.scrollHeight,
+      behavior: "smooth",
+    });
+  }, [messages, open]);
 
   useEffect(() => {
     if (pathname === "/chat" || pathname === "/video") return;
@@ -220,21 +248,67 @@ function SupportChat() {
 
   if (pathname === "/chat" || pathname === "/video") return null;
 
-  function sendMessage(event: FormEvent) {
+  async function sendMessage(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     const text = value.trim();
-    if (!text) return;
-    setMessages((current) => [...current, { text, fromUser: true }]);
+    if (!text || isSending) return;
+    setMessages((current) => [
+      ...current,
+      { text, fromUser: true },
+      { text: "Searching GIIT information…", fromUser: false },
+    ]);
     setValue("");
-    window.setTimeout(() => {
+    setIsSending(true);
+
+    try {
+      const response = await fetch("/api/chat", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ messages: [{ role: "user", content: text }] }),
+      });
+      const result: unknown = await response.json();
+
+      if (!response.ok) {
+        const errorMessage =
+          isObjectRecord(result) && typeof result.error === "string"
+            ? result.error
+            : "I couldn't look that up right now. Please try again.";
+        throw new Error(errorMessage);
+      }
+
+      if (!isSupportChatResponse(result)) {
+        throw new Error("I couldn't look that up right now. Please try again.");
+      }
+
+      const sources =
+        Array.isArray(result.sources)
+          ? result.sources.filter(
+              (source): source is { title: string; path: string } =>
+                isObjectRecord(source) &&
+                "title" in source &&
+                typeof source.title === "string" &&
+                "path" in source &&
+                typeof source.path === "string" &&
+                source.path.startsWith("/") &&
+                !source.path.startsWith("//"),
+            )
+          : [];
+
       setMessages((current) => [
-        ...current,
+        ...current.slice(0, -1),
+        { text: result.reply, fromUser: false, sources },
+      ]);
+    } catch (error) {
+      setMessages((current) => [
+        ...current.slice(0, -1),
         {
-          text: "Thanks for reaching out! This is a preview — real support is coming soon. For urgent help, email admin@giit.ng.",
+          text: error instanceof Error ? error.message : "I couldn't look that up right now. Please try again.",
           fromUser: false,
         },
       ]);
-    }, 800);
+    } finally {
+      setIsSending(false);
+    }
   }
 
   return (
@@ -245,14 +319,23 @@ function SupportChat() {
       <div className={`chat-panel${open ? " open" : ""}`}>
         <div className="chat-panel-head">
           <div className="chat-panel-av"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" /></svg></div>
-          <div className="chat-panel-info"><strong>GIIT Support</strong><span>We usually reply within a day</span></div>
+          <div className="chat-panel-info"><strong>GIIT Support</strong><span>Ask about information on this site</span></div>
         </div>
-        <div className="chat-messages">
-          {messages.map((message, index) => <div className={`chat-bubble${message.fromUser ? " user" : ""}`} key={`${index}-${message.text}`}>{message.text}</div>)}
+        <div className="chat-messages" ref={messagesContainerRef}>
+          {messages.map((message, index) => (
+            <div className={`chat-bubble${message.fromUser ? " user" : ""}`} key={`${index}-${message.text}`}>
+              {message.text}
+              {message.sources?.map((source) => (
+                <Link href={source.path} key={`${source.path}-${source.title}`}>
+                  {source.title}
+                </Link>
+              ))}
+            </div>
+          ))}
         </div>
         <form className="chat-panel-input" onSubmit={sendMessage}>
-          <input value={value} onChange={(event) => setValue(event.target.value)} placeholder="Type a message…" aria-label="Message" />
-          <button type="submit" aria-label="Send message"><svg viewBox="0 0 24 24"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7z" /></svg></button>
+          <input value={value} onChange={(event) => setValue(event.target.value)} placeholder="Ask about GIIT…" aria-label="Message" disabled={isSending} />
+          <button type="submit" aria-label="Send message" disabled={isSending || !value.trim()}><svg viewBox="0 0 24 24"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7z" /></svg></button>
         </form>
       </div>
       <button className={`chat-toggle${open ? " open" : ""}`} aria-label={open ? "Close support chat" : "Open support chat"} onClick={() => setOpen((current) => !current)}>
@@ -268,11 +351,7 @@ export function SiteShell({ children }: { children: ReactNode }) {
   const [openDropdown, setOpenDropdown] = useState<string | null>(null);
   const [searchOpen, setSearchOpen] = useState(false);
   const [searchValue, setSearchValue] = useState("");
-  const [loginOpen, setLoginOpen] = useState(false);
-  const [passwordVisible, setPasswordVisible] = useState(false);
-  const [loginStatus, setLoginStatus] = useState("");
   const searchDialog = useRef<HTMLDialogElement>(null);
-  const loginDialog = useRef<HTMLDialogElement>(null);
   const nav = useRef<HTMLElement>(null);
 
   useEffect(() => {
@@ -284,11 +363,6 @@ export function SiteShell({ children }: { children: ReactNode }) {
     if (searchOpen) searchDialog.current?.showModal();
     else searchDialog.current?.close();
   }, [searchOpen]);
-
-  useEffect(() => {
-    if (loginOpen) loginDialog.current?.showModal();
-    else loginDialog.current?.close();
-  }, [loginOpen]);
 
   useEffect(() => {
     function closeOutside(event: MouseEvent) {
@@ -305,11 +379,6 @@ export function SiteShell({ children }: { children: ReactNode }) {
     setMobileOpen(false);
     setOpenDropdown(null);
   };
-
-  function submitLogin(event: FormEvent) {
-    event.preventDefault();
-    setLoginStatus("Login is not connected yet — this is a preview.");
-  }
 
   return (
     <>
@@ -329,7 +398,7 @@ export function SiteShell({ children }: { children: ReactNode }) {
           </nav>
           <div className="act">
             <button className="icon" aria-label="Search" onClick={() => setSearchOpen(true)}><Icon name="search" /></button>
-            <button className="icon" aria-label="Log in" onClick={() => setLoginOpen(true)}><Icon name="user" /></button>
+            <Link className="icon" href="/account" aria-label="Account"><Icon name="user" /></Link>
             <Link className="btn" href="/build">Get started</Link>
             <button className="icon" id="menu" aria-label="Menu" aria-expanded={mobileOpen} onClick={() => setMobileOpen((value) => !value)}>
               <span className="bar1" /><span className="bar2" /><span className="bar3" />
@@ -347,27 +416,6 @@ export function SiteShell({ children }: { children: ReactNode }) {
           {filteredSearchLinks.map((link) => <SiteLink key={link.href} href={link.href} onNavigate={() => setSearchOpen(false)}>{link.description ? `${link.label}: ${link.description}` : link.label}</SiteLink>)}
           {!filteredSearchLinks.length && <p style={{ padding: "12px 20px", fontSize: 14, color: "var(--mute)" }}>No matches.</p>}
         </div>
-      </dialog>
-      <dialog ref={loginDialog} id="login" className="login-dialog" onClose={() => setLoginOpen(false)}>
-        <div className="login-header">
-          <Link className="login-brand" href="/" onClick={() => setLoginOpen(false)}><Image src="/logo.png" width={112} height={40} alt="Go Invent It (GIIT) Lab" /></Link>
-          <button className="login-close" aria-label="Close" onClick={() => setLoginOpen(false)}><Icon name="close" /></button>
-        </div>
-        <h2 className="login-title">Welcome back</h2>
-        <p className="login-sub">Sign in to your Go Invent It (GIIT) Lab account.</p>
-        <form className="login-form" onSubmit={submitLogin}>
-          <label className="login-label">Email address<input type="email" required autoComplete="email" placeholder="you@example.com" /></label>
-          <label className="login-label">Password
-            <div className="login-pw-wrap"><input type={passwordVisible ? "text" : "password"} required autoComplete="current-password" placeholder="Enter your password" />
-              <button type="button" className="login-pw-toggle" aria-label={passwordVisible ? "Hide password" : "Show password"} onClick={() => setPasswordVisible((value) => !value)}><Icon name="eye" /></button>
-            </div>
-          </label>
-          <div className="login-forgot"><Link href="/contact">Forgot password?</Link></div>
-          <button className="btn" type="submit" style={{ width: "100%", justifyContent: "center" }}>Sign in</button>
-          <p role="status" id="login-status">{loginStatus}</p>
-        </form>
-        <div className="login-divider"><span>or</span></div>
-        <div className="login-register"><Link className="btn ghost" href="/build" onClick={() => setLoginOpen(false)}>Create your GIIT account</Link></div>
       </dialog>
       {children}
       <SiteFooter />

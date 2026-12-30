@@ -79,10 +79,28 @@ export default function HomePage() {
                 {"\r\n          "}
                 <Link className="btn" href="/build">{"Start building"}</Link>
                 {"\r\n          "}
-                <Link className="btn ghost" href="/campus">{"Campus guide"}</Link>
+                <Link className="btn ghost" href="/community">{"Join the community"}</Link>
                 {"\r\n        "}
               </div>
               {"\r\n      "}
+            </div>
+            <div className="stats-bar">
+              <div className="stat-item">
+                <strong>{"5"}</strong>
+                <span>{"Hub cities across South East Nigeria"}</span>
+              </div>
+              <div className="stat-item">
+                <strong>{"50+"}</strong>
+                <span>{"Skilled people in the talent queue"}</span>
+              </div>
+              <div className="stat-item">
+                <strong>{"20+"}</strong>
+                <span>{"Products live in the marketplace"}</span>
+              </div>
+              <div className="stat-item">
+                <strong>{"15+"}</strong>
+                <span>{"Investors connected to our founders"}</span>
+              </div>
             </div>
             {"\r\n    "}
           </div>
@@ -91,31 +109,6 @@ export default function HomePage() {
         {"\r\n\r\n  "}
         <div className="w">
           {"\r\n  "}
-          {"\r\n  "}
-          <div className="stats-bar">
-            {"\r\n    "}
-            <div className="stat-item">
-              <strong>{"5"}</strong>
-              <span>{"Hub cities across South East Nigeria"}</span>
-            </div>
-            {"\r\n    "}
-            <div className="stat-item">
-              <strong>{"50+"}</strong>
-              <span>{"Skilled people in the talent queue"}</span>
-            </div>
-            {"\r\n    "}
-            <div className="stat-item">
-              <strong>{"20+"}</strong>
-              <span>{"Products live in the marketplace"}</span>
-            </div>
-            {"\r\n    "}
-            <div className="stat-item">
-              <strong>{"15+"}</strong>
-              <span>{"Investors connected to our founders"}</span>
-            </div>
-            {"\r\n  "}
-          </div>
-          {"\r\n\r\n  "}
           {"\r\n  "}
           <h2 id="paths">{"What do you want to do today?"}</h2>
           <p className="section-summary blog-summary">
@@ -202,13 +195,11 @@ export default function HomePage() {
               {"\r\n      "}
               <div>
                 {"\r\n        "}
-                <p className="startup-eyebrow">{"Built in the GIIT ecosystem"}</p>
-                {"\r\n        "}
-                <h2>{"Startups building now"}</h2>
+                <h2>{"Companies built in the GIIT ecosystem"}</h2>
                 {"\r\n      "}
               </div>
               {"\r\n      "}
-              <p>{"Real platforms solving practical problems across education, commerce, safety, community and AI."}</p>
+              <p>{"Explore startups founded, built or supported through Go Invent It across education, commerce, safety, community, rewards and artificial intelligence."}</p>
               {"\r\n    "}
             </div>
             {"\r\n    "}

@@ -40,9 +40,9 @@ const pageSeo = {
   },
   chat: {
     path: "/chat",
-    title: "AI Assistant for Startup Founders | GIIT Lab",
+    title: "GIIT AI Assistant | Site Answers & Founder Guidance",
     description:
-      "Explore the GIIT Lab AI assistant preview for startup research, product planning and founder workflows. AI features are a preview and are not professional advice.",
+      "Ask about GIIT Lab programs and services or get practical general guidance for building a startup.",
     keywords: ["AI assistant for startups", "startup planning AI", "founder tools Nigeria", "GIIT Lab AI assistant"],
   },
   classes: {
@@ -131,9 +131,9 @@ const pageSeo = {
   },
   video: {
     path: "/video",
-    title: "Video Rooms for Founders & Remote Teams | GIIT Lab",
+    title: "GIIT Class Video Rooms | Secure Member Access",
     description:
-      "Preview browser-based video rooms for founders, collaborators and remote teams in the GIIT Lab ecosystem.",
+      "Join your assigned GIIT class video room with a verified account and class code.",
     keywords: ["video rooms for startups", "remote team video calls", "founder collaboration", "GIIT Lab video"],
   },
 } as const;

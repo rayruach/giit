@@ -85,6 +85,7 @@ export function ScrollAutoplayVideo() {
       <video
         ref={videoRef}
         className="giit-video"
+        loop
         muted
         playsInline
         preload="none"
@@ -124,6 +125,7 @@ export function ScrollAutoplayVideo() {
           <video
             ref={expandedVideoRef}
             controls
+            loop
             muted
             playsInline
             preload="none"
