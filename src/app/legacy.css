@@ -232,7 +232,7 @@ dialog a{display:block;padding:10px 0;border-bottom:1px solid var(--line)}
 dialog form button{justify-self:start}
 
 /* ── Inner pages ──────────────────────────────────────────── */
-.page-hero{position:relative;min-height:390px;margin:28px 0 48px;padding:56px;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden;border:0;border-radius:28px;background-image:linear-gradient(90deg,rgba(5,27,58,.94) 0%,rgba(5,27,58,.78) 48%,rgba(5,27,58,.22) 100%),url('/hero-founders.jpg');background-position:center;background-size:cover;color:#fff;box-shadow:var(--shadow)}
+.page-hero{position:relative;min-height:430px;width:100vw;margin:0 0 48px calc(50% - 50vw);padding:56px max(32px,calc((100vw - 1240px)/2));display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden;border:0;border-radius:0;background-image:linear-gradient(90deg,rgba(5,27,58,.94) 0%,rgba(5,27,58,.78) 48%,rgba(5,27,58,.22) 100%),url('/hero-founders.jpg');background-position:center;background-size:cover;color:#fff;box-shadow:none}
 .page-hero h1{position:relative;max-width:760px;font-size:clamp(30px,5vw,56px);color:#fff}
 .page-hero p{position:relative;color:#f1f5fa;max-width:58ch;margin-top:14px;font-size:17px}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-top:10px}
@@ -276,7 +276,7 @@ footer a:hover{color:var(--ink)}
   .steps{grid-template-columns:1fr}
   .footer-grid{grid-template-columns:1fr 1fr}
   .campus-location{grid-template-columns:1fr}
-  .page-hero{min-height:340px;margin-top:18px;padding:34px 26px;border-radius:20px;background-position:62% center}
+  .page-hero{min-height:360px;margin-top:0;padding:34px 26px;background-position:62% center}
   .section{margin-top:40px}
   .more{margin-top:56px}
 }
