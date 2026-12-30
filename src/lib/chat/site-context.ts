@@ -1,0 +1,215 @@
+import { sitemapPages } from "@/app/seo";
+
+type SiteDocument = {
+  title: string;
+  path: string;
+  content: string;
+  keywords: string[];
+};
+
+const curatedDocuments: SiteDocument[] = [
+  {
+    title: "GIIT Lab overview",
+    path: "/",
+    content:
+      "Go Invent It (GIIT) Lab supports early-stage founders and builders with workspace, co-founder matching, funding connections, classes, community, a talent directory, and a startup marketplace. The homepage lists 5 hub cities, 50+ people in the talent queue, 20+ products in the marketplace, and 15+ investors connected to founders.",
+    keywords: ["GIIT", "Go Invent It", "overview", "services", "founders", "startup"],
+  },
+  {
+    title: "GIIT founder",
+    path: "/about",
+    content:
+      "Go Invent It (GIIT) Lab was founded by Raymond Arinze Jnr., also known as Raymond Ruach. The About page describes him as a software developer.",
+    keywords: ["founder", "founders", "who", "Raymond", "Arinze", "Ruach"],
+  },
+  {
+    title: "GIIT hub locations",
+    path: "/spaces",
+    content:
+      "The site lists physical workspaces in Enugu, Anambra, Asaba, Port Harcourt, and Abuja. Contact GIIT to confirm current availability and directions.",
+    keywords: ["hub", "hubs", "location", "locations", "where", "space", "workspace", "address", "cities"],
+  },
+  {
+    title: "Funding and demo days",
+    path: "/funding",
+    content:
+      "GIIT describes quarterly investor demo days. Five startups are selected each round. Applications are free and open to GIIT members. GIIT helps founders prepare a pitch and make warm investor introductions.",
+    keywords: ["funding", "investor", "investors", "demo", "pitch", "capital", "application"],
+  },
+  {
+    title: "Hiring and talent",
+    path: "/hire",
+    content:
+      "The hire page includes illustrative profiles across technology, design, data and AI, marketing, media, sales, operations, finance, HR, legal, and wellness. The public page says applying for GIIT work is free and talent profiles cost ₦1,000 per week. The example profiles are not verified available people.",
+    keywords: ["hire", "hiring", "talent", "people", "profiles", "service", "cost", "price", "fee"],
+  },
+  {
+    title: "GIIT marketplace",
+    path: "/buy",
+    content:
+      "The marketplace is for software, apps, templates, tools, and hardware built by founders. Visitors can browse products on /buy; builders can list products on /sell.",
+    keywords: ["marketplace", "products", "buy", "sell", "software", "apps", "templates", "tools", "hardware"],
+  },
+  {
+    title: "Co-founder matching",
+    path: "/match",
+    content:
+      "GIIT offers founder matching for people looking for technical or business co-founders. Visit /match for details.",
+    keywords: ["co-founder", "cofounder", "matching", "technical", "business", "partner"],
+  },
+  {
+    title: "GIIT class video rooms",
+    path: "/video",
+    content:
+      "To join a GIIT class video room, sign in with a verified GIIT account, ask staff to assign that account to the class, select the assigned class, and enter its 8-digit class code.",
+    keywords: ["video", "class", "code", "join", "account", "membership", "meeting"],
+  },
+  {
+    title: "GIIT contact information",
+    path: "/contact",
+    content:
+      "Email admin@giit.ng or call +234 810 760 4760. The listed address is 70 Old Onitsha Road, Nnewi, Anambra 453101. Listed office hours are Monday–Friday, 8am–6pm.",
+    keywords: ["contact", "email", "phone", "address", "office", "hours", "visit"],
+  },
+  {
+    title: "Featured startups",
+    path: "/#startups",
+    content:
+      "RadSmart provides school management and assessment tools. Upfront is an online agreement platform for formalizing transactions and upfront payments.",
+    keywords: ["startups", "RadSmart", "Upfront", "education", "school", "agreements", "commerce"],
+  },
+];
+
+const pageDocuments: SiteDocument[] = sitemapPages.map((page) => ({
+  title: page.title,
+  path: page.path,
+  content: page.description,
+  keywords: [...page.keywords],
+}));
+
+const documentsByPath = new Map<string, SiteDocument>();
+for (const document of [...curatedDocuments, ...pageDocuments]) {
+  const existing = documentsByPath.get(document.path);
+  if (!existing) {
+    documentsByPath.set(document.path, { ...document });
+  } else {
+    existing.content = `${existing.content} ${document.content}`;
+    existing.keywords = [...new Set([...existing.keywords, ...document.keywords])];
+  }
+}
+
+const documents = [...documentsByPath.values()];
+const stopWords = new Set([
+  "a", "an", "and", "are", "about", "can", "do", "does", "for", "from",
+  "how", "i", "in", "is", "it", "me", "of", "on", "or", "the", "to",
+  "what", "when", "where", "which", "who", "with", "you", "your",
+]);
+
+function tokenize(value: string) {
+  const words = value.toLowerCase().match(/[a-z0-9]+/g) ?? [];
+  return words.flatMap((word) => {
+    if (word.length <= 1 || stopWords.has(word)) return [];
+    return word.endsWith("s") && word.length > 3
+      ? [word, word.slice(0, -1)]
+      : [word];
+  });
+}
+
+function getOverview() {
+  return curatedDocuments[0];
+}
+
+export function searchSiteKnowledge(query: string) {
+  const normalizedQuery = query.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+  if (/^(hi|hello|hey|howdy|good morning|good afternoon|good evening)( there)?$/.test(normalizedQuery)) {
+    return {
+      reply:
+        "Hi! I can help with GIIT's services, hub locations, funding, hiring, co-founder matching, or marketplace. What would you like to know?",
+      sources: [{ title: getOverview().title, path: getOverview().path }],
+    };
+  }
+
+  const queryTerms = [...new Set(tokenize(query))];
+  if (queryTerms.length === 0) {
+    return {
+      reply: `Hi! Ask me about GIIT's services, hubs, funding, hiring, or marketplace. ${getOverview().content}`,
+      sources: [{ title: getOverview().title, path: getOverview().path }],
+    };
+  }
+
+  if (
+    /\b(founder|founded)\b/.test(normalizedQuery) &&
+    /\b(giit|go invent it)\b/.test(normalizedQuery)
+  ) {
+    const founder = curatedDocuments.find((document) => document.title === "GIIT founder");
+    if (founder) {
+      return {
+        reply: `${founder.title}: ${founder.content}`,
+        sources: [{ title: founder.title, path: founder.path }],
+      };
+    }
+  }
+
+  const documentFrequency = new Map<string, number>();
+  const documentTerms = documents.map((document) => {
+    const terms = new Set(tokenize(`${document.title} ${document.path} ${document.content} ${document.keywords.join(" ")}`));
+    for (const term of terms) {
+      documentFrequency.set(term, (documentFrequency.get(term) ?? 0) + 1);
+    }
+    return terms;
+  });
+
+  const ranked = documents
+    .map((document, index) => {
+      const terms = documentTerms[index];
+      let score = 0;
+
+      for (const term of queryTerms) {
+        if (!terms.has(term)) continue;
+        const frequency = documentFrequency.get(term) ?? 1;
+        const inverseFrequency = Math.log(1 + documents.length / frequency);
+        const titleTerms = new Set(tokenize(document.title));
+        const pathTerms = new Set(tokenize(document.path));
+        const keywordTerms = new Set(tokenize(document.keywords.join(" ")));
+        score += inverseFrequency * (
+          (titleTerms.has(term) ? 4 : 0) +
+          (pathTerms.has(term) ? 2 : 0) +
+          (keywordTerms.has(term) ? 2 : 0) +
+          1
+        );
+      }
+
+      const searchableText = `${document.title} ${document.path} ${document.content}`
+        .toLowerCase()
+        .replace(/[^a-z0-9]+/g, " ");
+      if (normalizedQuery.length > 3 && searchableText.includes(normalizedQuery)) {
+        score += 4;
+      }
+
+      return { document, score };
+    })
+    .filter((result) => result.score > 0)
+    .sort((left, right) => right.score - left.score)
+    .slice(0, 3);
+
+  if (ranked.length === 0) {
+    return {
+      reply:
+        "I couldn't find that detail in the GIIT site information I can search. Try asking about services, hub locations, funding, hiring, or the marketplace. For an official answer, visit /contact or email admin@giit.ng.",
+      sources: [],
+    };
+  }
+
+  const highestScore = ranked[0].score;
+  const matches = ranked.filter((result) => result.score >= highestScore * 0.55);
+
+  return {
+    reply: matches
+      .map(({ document }) => `${document.title}: ${document.content}`)
+      .join("\n\n"),
+    sources: matches.map(({ document }) => ({
+      title: document.title,
+      path: document.path,
+    })),
+  };
+}
