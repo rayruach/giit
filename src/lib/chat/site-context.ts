@@ -195,7 +195,7 @@ export function searchSiteKnowledge(query: string) {
   if (ranked.length === 0) {
     return {
       reply:
-        "I couldn't find that detail in the GIIT site information I can search. Try asking about services, hub locations, funding, hiring, or the marketplace. For an official answer, visit /contact or email admin@giit.ng.",
+        "Please state clearly what you want help with. I can answer questions about GIIT services, hub locations, funding and demo days, classes and video rooms, hiring and talent, the marketplace, co-founder matching, community, events, and contact information.",
       sources: [],
     };
   }
