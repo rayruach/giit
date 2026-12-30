@@ -132,10 +132,6 @@ export default function MatchPage() {
             {"\r\n      "}
             <div className="quality">
               {"\r\n        "}
-              <svg viewBox="0 0 24 24" fill="none">
-                <circle cx="12" cy="12" r="10"></circle>
-                <path d="M12 8v4l3 3"></path>
-              </svg>
               {"\r\n        "}
               <div>
                 <h3>{"Compatible working style"}</h3>

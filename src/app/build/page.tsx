@@ -68,9 +68,6 @@ export default function BuildPage() {
               <div className="perk">
                 {"\r\n          "}
                 <div className="perk-icon">
-                  <svg viewBox="0 0 24 24" fill="none">
-                    <path d="M12 2l3 7h7l-6 4 2 7-6-4-6 4 2-7-6-4h7z"></path>
-                  </svg>
                 </div>
                 {"\r\n          "}
                 <div className="perk-text">
@@ -554,9 +551,6 @@ export default function BuildPage() {
               {"\r\n        "}
               <div className="option-card multi" data-value="funding">
                 {"\r\n          "}
-                <svg viewBox="0 0 24 24" fill="none">
-                  <path d="M12 2l3 7h7l-6 4 2 7-6-4-6 4 2-7-6-4h7z"></path>
-                </svg>
                 {"\r\n          "}
                 <strong>{"Funding or investors"}</strong>
                 {"\r\n        "}

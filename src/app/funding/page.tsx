@@ -86,10 +86,6 @@ export default function FundingPage() {
             {"\r\n      "}
             <div className="investor-card">
               {"\r\n        "}
-              <svg viewBox="0 0 24 24" fill="none">
-                <circle cx="12" cy="12" r="10"></circle>
-                <path d="M12 8v4l3 3"></path>
-              </svg>
               {"\r\n        "}
               <h3>{"Problem clarity"}</h3>
               {"\r\n        "}
