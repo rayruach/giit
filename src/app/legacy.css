@@ -618,3 +618,174 @@ button.hire-profile-contact{padding:0;border:0;background:transparent;font:inher
   .ai-chat-topbar .ai-chat-eyebrow{max-width:190px}
   .ai-chat-compose>p{line-height:1.5}
 }
+
+/* Shared interface system */
+:root{
+  --content-width:1120px;
+  --space-1:4px;
+  --space-2:8px;
+  --space-3:12px;
+  --space-4:16px;
+  --space-5:24px;
+  --space-6:32px;
+  --space-7:48px;
+  --space-8:64px;
+  --radius-card:20px;
+  --radius-control:10px;
+  --focus-ring:0 0 0 3px #09488633;
+}
+
+body{
+  line-height:1.65;
+}
+
+main h1,
+main h2,
+main h3{
+  text-wrap:balance;
+  letter-spacing:-.025em;
+}
+
+main h1{
+  font-size:clamp(34px,5vw,56px);
+  line-height:1.08;
+}
+
+main h2{
+  font-size:clamp(24px,3vw,34px);
+  line-height:1.18;
+}
+
+main h3{
+  font-size:clamp(18px,2vw,22px);
+  line-height:1.28;
+}
+
+main p{
+  line-height:1.65;
+}
+
+.btn,
+.btn.ghost{
+  min-height:44px;
+  border-radius:var(--radius-control);
+  padding:11px 18px;
+  font-size:14px;
+  line-height:1.2;
+  font-weight:700;
+  transition:background .18s,border-color .18s,box-shadow .18s,transform .18s;
+}
+
+.btn:hover,
+.btn.ghost:hover{
+  transform:translateY(-1px);
+}
+
+.btn:focus-visible,
+.btn.ghost:focus-visible,
+.icon:focus-visible,
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible{
+  outline:none;
+  box-shadow:var(--focus-ring);
+}
+
+.btn:disabled,
+button:disabled,
+input:disabled,
+select:disabled,
+textarea:disabled{
+  cursor:not-allowed;
+  opacity:.58;
+}
+
+input,
+select,
+textarea{
+  border-radius:var(--radius-control);
+  transition:border-color .18s,box-shadow .18s;
+}
+
+.section,
+.cards,
+.pillars,
+.mv-grid,
+.stats-row,
+.video-join-layout,
+.admin-classes-grid,
+.admin-members-grid,
+.hire-directory-controls,
+.hire-directory{
+  gap:var(--space-5);
+}
+
+.section{
+  margin-top:var(--space-8);
+}
+
+.card,
+.tile,
+.mv-card,
+.pillar,
+.founder-wrap,
+.about-cta,
+.video-join-card,
+.video-join-info,
+.admin-create-card,
+.admin-class-card,
+.hire-directory-controls,
+.hire-profile-card{
+  border-radius:var(--radius-card);
+  box-shadow:var(--shadow);
+}
+
+.page-hero h1,
+.about-page-hero h1{
+  font-size:clamp(34px,5vw,56px);
+  line-height:1.08;
+}
+
+.page-hero p,
+.about-page-hero p{
+  font-size:17px;
+  line-height:1.65;
+}
+
+@media(max-width:760px){
+  main h1,
+  .page-hero h1,
+  .about-page-hero h1{
+    font-size:clamp(32px,10vw,42px);
+  }
+
+  main h2{
+    font-size:26px;
+  }
+
+  main h3{
+    font-size:18px;
+  }
+
+  .section{
+    margin-top:var(--space-7);
+  }
+
+  .page-hero p,
+  .about-page-hero p{
+    font-size:15px;
+  }
+}
+
+@media(prefers-reduced-motion:reduce){
+  *,
+  *::before,
+  *::after{
+    scroll-behavior:auto!important;
+    transition-duration:.01ms!important;
+    animation-duration:.01ms!important;
+    animation-iteration-count:1!important;
+  }
+}
