@@ -174,10 +174,6 @@ export default function CampusPage() {
           Explore our physical campuses, technology residency facilities,
           learning spaces and student life across iResidency locations.
         </p>
-        <div className="campus-hero-actions">
-          <Link className="btn" href="/contact?topic=prospectus">Read prospectus</Link>
-          <Link className="btn ghost" href="/contact?topic=admission">Admission guidelines</Link>
-        </div>
       </div>
 
       <section className="campus-guides" id="campus-explore" aria-labelledby="campus-overview-title">
@@ -292,7 +288,11 @@ export default function CampusPage() {
           <h2>Planning a campus visit?</h2>
           <p>Confirm directions, opening hours and department contacts before you arrive.</p>
         </div>
-        <Link className="btn" href="/contact">Ask about a visit</Link>
+        <div className="campus-contact-actions">
+          <Link className="btn" href="/contact?topic=prospectus">Read prospectus</Link>
+          <Link className="btn ghost" href="/contact?topic=admission">Admission guidelines</Link>
+          <Link className="btn ghost" href="/contact">Ask about a visit</Link>
+        </div>
       </div>
     </main>
   );
