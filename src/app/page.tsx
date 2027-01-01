@@ -73,7 +73,7 @@ export default function HomePage() {
                 <span>{"Build the journey with us."}</span>
               </h1>
               {"\r\n        "}
-              <p>{"GIIT Lab helps founders validate ideas, build products, assemble teams, access markets and grow companies through one connected ecosystem."}</p>
+              <p>{"Go Invent It (GIIT) Lab gives early-stage founders a desk, a co-founder, funding, and a marketplace. All in one place."}</p>
               {"\r\n        "}
               <div className="row">
                 {"\r\n          "}
