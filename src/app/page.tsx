@@ -202,13 +202,13 @@ export default function HomePage() {
               {"\r\n    "}
             </div>
             {"\r\n    "}
-            <div className="startup-grid">
+            <div className="startup-grid" aria-label="GIIT startup portfolio">
               {"\r\n      "}
               <article className="startup-card">
                 {"\r\n        "}
                 <div className="startup-meta">
-                  <span>{"EdTech"}</span>
-                  <span className="startup-status">{"Live"}</span>
+                  <span className="startup-logo">{"RS"}</span>
+                  <span className="startup-status">{"EdTech"}</span>
                 </div>
                 {"\r\n        "}
                 <h3>{"RadSmart"}</h3>
@@ -225,8 +225,8 @@ export default function HomePage() {
               <article className="startup-card">
                 {"\r\n        "}
                 <div className="startup-meta">
-                  <span>{"Legal and Commerce"}</span>
-                  <span className="startup-status">{"Live"}</span>
+                  <span className="startup-logo">{"UP"}</span>
+                  <span className="startup-status">{"Commerce"}</span>
                 </div>
                 {"\r\n        "}
                 <h3>{"Upfront"}</h3>
@@ -243,8 +243,8 @@ export default function HomePage() {
               <article className="startup-card">
                 {"\r\n        "}
                 <div className="startup-meta">
-                  <span>{"Emergency Response"}</span>
-                  <span className="startup-status">{"Live"}</span>
+                  <span className="startup-logo">{"SE"}</span>
+                  <span className="startup-status">{"Safety"}</span>
                 </div>
                 {"\r\n        "}
                 <h3>{"SEER"}</h3>
@@ -256,6 +256,33 @@ export default function HomePage() {
                   <span aria-hidden="true">{"→"}</span>
                 </a>
                 {"\r\n      "}
+              </article>
+              <article className="startup-card">
+                <div className="startup-meta">
+                  <span className="startup-logo">{"GV"}</span>
+                  <span className="startup-status">{"Community"}</span>
+                </div>
+                <h3>{"Givers"}</h3>
+                <p>{"Community-powered giving and support for people and causes."}</p>
+                <a href="/startups">{"Explore startup "}<span aria-hidden="true">{"→"}</span></a>
+              </article>
+              <article className="startup-card">
+                <div className="startup-meta">
+                  <span className="startup-logo">{"CT"}</span>
+                  <span className="startup-status">{"Food Tech"}</span>
+                </div>
+                <h3>{"ChopTask"}</h3>
+                <p>{"A practical marketplace for local food and task services."}</p>
+                <a href="/startups">{"Explore startup "}<span aria-hidden="true">{"→"}</span></a>
+              </article>
+              <article className="startup-card">
+                <div className="startup-meta">
+                  <span className="startup-logo">{"CA"}</span>
+                  <span className="startup-status">{"Artificial Intelligence"}</span>
+                </div>
+                <h3>{"CedAI"}</h3>
+                <p>{"AI-powered tools designed to make everyday work more efficient."}</p>
+                <a href="/startups">{"Explore startup "}<span aria-hidden="true">{"→"}</span></a>
               </article>
               {"\r\n    "}
             </div>
