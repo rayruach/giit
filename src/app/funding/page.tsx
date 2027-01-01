@@ -19,13 +19,6 @@ export default function FundingPage() {
           {"\r\n    "}
           <p>{"GIIT connects early-stage founders with investors, runs quarterly demo days and helps you prepare a clear pitch."}</p>
           {"\r\n    "}
-          <div className="row" style={{ marginTop: "28px" }}>
-            {"\r\n      "}
-            <a className="btn" href="#apply">{"Apply now"}</a>
-            {"\r\n      "}
-            <a className="btn ghost" href="#how">{"How it works"}</a>
-            {"\r\n    "}
-          </div>
           {"\r\n  "}
         </div>
         {"\r\n\r\n  "}

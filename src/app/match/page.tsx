@@ -20,13 +20,6 @@ export default function MatchPage() {
           {"\r\n    "}
           <p>{"Tell us what you are building and what skills you need. We will help you find someone who complements your strengths."}</p>
           {"\r\n    "}
-          <div className="row" style={{ marginTop: "28px" }}>
-            {"\r\n      "}
-            <a className="btn" href="#apply">{"Apply for matching"}</a>
-            {"\r\n      "}
-            <a className="btn ghost" href="#browse">{"Browse profiles"}</a>
-            {"\r\n    "}
-          </div>
           {"\r\n  "}
         </div>
         {"\r\n\r\n  "}
