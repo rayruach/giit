@@ -280,11 +280,15 @@ export default function HomePage() {
           {"\r\n  "}
           <section className="more" id="faq">
             {"\r\n    "}
-            <h2>{"Questions"}</h2>
-            <p className="section-summary">
-              {"Quick answers about building, workspace, funding and getting involved with GIIT."}
-            </p>
+            <div className="faq-heading">
+              <div>
+                <p className="faq-eyebrow">{"Questions, answered"}</p>
+                <h2>{"Everything you need to get started"}</h2>
+              </div>
+              <p>{"Quick answers about building, workspace, funding and getting involved with GIIT."}</p>
+            </div>
             {"\r\n    "}
+            <div className="faq-list">
             <details>
               <summary>{"Who is Go Invent It (GIIT) Lab for?"}</summary>
               <p>{"Early-stage founders, engineers, designers, marketers, startups and skilled people across and beyond. If you are building something, there is a place for you here."}</p>
@@ -323,6 +327,7 @@ export default function HomePage() {
                 {" for details and pricing."}
               </p>
             </details>
+            </div>
             {"\r\n  "}
           </section>
           {"\r\n\r\n  "}
