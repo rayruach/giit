@@ -33,8 +33,8 @@ const curatedDocuments: SiteDocument[] = [
     title: "Funding and demo days",
     path: "/funding",
     content:
-      "GIIT describes quarterly investor demo days. Five startups are selected each round. Applications are free and open to GIIT members. GIIT helps founders prepare a pitch and make warm investor introductions.",
-    keywords: ["funding", "investor", "investors", "demo", "pitch", "capital", "application"],
+      "GIIT runs quarterly investor demo days. Five startups are selected each round. Applications are free and open to GIIT members. Founders should explain their problem clearly, show a strong and complementary team, provide evidence of early traction, and explain the market opportunity. GIIT helps founders prepare a pitch and make warm introductions to investors whose stage and sector match.",
+    keywords: ["funding", "investor", "investors", "demo", "pitch", "capital", "application", "traction", "team", "market", "problem"],
   },
   {
     title: "Hiring and talent",
