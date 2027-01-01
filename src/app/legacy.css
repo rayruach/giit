@@ -3,14 +3,14 @@
 .mobile-nav-backdrop{position:fixed;inset:70px 0 0;z-index:99;width:100%;height:calc(100dvh - 70px);border:0;background:#100c2e66}
 .chat-bubble.user{background:#094886;color:#fff;margin-left:auto;border-radius:12px;border-top-right-radius:3px}
 
-:root{--bg:#f6f5ff;--card:#fff;--ink:#100c2e;--mute:#575375;--line:#100c2e1a;--shadow:0 4px 24px #100c2e0d;--shadow-hover:0 12px 40px #100c2e18;--radius:24px;--radius-sm:14px;color-scheme:light}
+:root{--bg:#ffffff;--card:#fff;--ink:#100c2e;--mute:#576579;--line:#dbe4ec;--shadow:0 4px 24px #071a2b0d;--shadow-hover:0 12px 40px #071a2b18;--radius:24px;--radius-sm:14px;color-scheme:light}
 
 /* Reset */
 *{box-sizing:border-box;margin:0;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:90px}
 /* Hard lock — nothing escapes the viewport */
 html,body{max-width:100%;overflow-x:hidden}
-body{background:var(--bg);color:var(--ink);font:16px/1.65 Sora,system-ui,sans-serif;transform:none!important}
+body{background:#fff;color:var(--ink);font:16px/1.65 Sora,system-ui,sans-serif;transform:none!important}
 a{color:inherit;text-decoration:none;transition:color .2s}
 img,svg,video{max-width:100%}
 
@@ -259,7 +259,7 @@ summary{cursor:pointer;font-weight:600;list-style:none}
 summary::after{content:"+";float:right;font-weight:400;font-size:18px;line-height:1}
 details[open] summary::after{content:"-"}
 
-#faq{padding:clamp(28px,5vw,52px);border:1px solid #dbe6f1;border-radius:28px;background:#f8fafc}
+#faq{padding:clamp(28px,5vw,52px);border:1px solid #dbe6f1;border-radius:28px;background:#fff}
 .faq-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:32px;margin-bottom:30px}
 .faq-heading h2{max-width:700px;margin:8px 0 0;font-size:clamp(28px,4vw,42px)}
 .faq-heading>p{max-width:38ch;color:var(--mute);font-size:14px}
@@ -516,7 +516,7 @@ button.hire-profile-contact{padding:0;border:0;background:transparent;font:inher
 }
 
 .nav-drop-menu a>svg{display:block;width:20px;height:20px;stroke:#094886;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;fill:none;flex-shrink:0}
-.partners-section{overflow:hidden;padding:72px 0;background:#f8fafc}
+.partners-section{overflow:hidden;padding:72px 0;background:#fff}
 .partners-section-full{position:relative;left:50%;width:100vw;margin:80px 0 0;transform:translateX(-50%)}
 .partner-heading{max-width:700px;margin:0 auto 34px;padding:0 20px;text-align:center}
 .partner-heading h2{margin:8px 0 12px;font-size:clamp(28px,4vw,42px)}
