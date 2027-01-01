@@ -332,7 +332,7 @@ export default function HomePage() {
           </section>
           {"\r\n\r\n  "}
           {"\r\n  "}
-          <div className="marquee-wrap">
+          <div className="marquee-wrap marquee-wrap-full">
             {"\r\n    "}
             <div className="partner-heading">
               <p className="partner-eyebrow">{"Built together"}</p>
