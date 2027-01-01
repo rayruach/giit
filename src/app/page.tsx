@@ -202,13 +202,13 @@ export default function HomePage() {
               {"\r\n    "}
             </div>
             {"\r\n    "}
-            <div className="startup-grid" aria-label="GIIT startup portfolio">
+            <div className="startup-grid">
               {"\r\n      "}
               <article className="startup-card">
                 {"\r\n        "}
                 <div className="startup-meta">
-                  <span className="startup-logo">{"RS"}</span>
-                  <span className="startup-status">{"EdTech"}</span>
+                  <span>{"EdTech"}</span>
+                  <span className="startup-status">{"Live"}</span>
                 </div>
                 {"\r\n        "}
                 <h3>{"RadSmart"}</h3>
@@ -225,8 +225,8 @@ export default function HomePage() {
               <article className="startup-card">
                 {"\r\n        "}
                 <div className="startup-meta">
-                  <span className="startup-logo">{"UP"}</span>
-                  <span className="startup-status">{"Commerce"}</span>
+                  <span>{"Legal and Commerce"}</span>
+                  <span className="startup-status">{"Live"}</span>
                 </div>
                 {"\r\n        "}
                 <h3>{"Upfront"}</h3>
@@ -243,8 +243,8 @@ export default function HomePage() {
               <article className="startup-card">
                 {"\r\n        "}
                 <div className="startup-meta">
-                  <span className="startup-logo">{"SE"}</span>
-                  <span className="startup-status">{"Safety"}</span>
+                  <span>{"Emergency Response"}</span>
+                  <span className="startup-status">{"Live"}</span>
                 </div>
                 {"\r\n        "}
                 <h3>{"SEER"}</h3>
@@ -256,33 +256,6 @@ export default function HomePage() {
                   <span aria-hidden="true">{"→"}</span>
                 </a>
                 {"\r\n      "}
-              </article>
-              <article className="startup-card">
-                <div className="startup-meta">
-                  <span className="startup-logo">{"GV"}</span>
-                  <span className="startup-status">{"Community"}</span>
-                </div>
-                <h3>{"Givers"}</h3>
-                <p>{"Community-powered giving and support for people and causes."}</p>
-                <a href="/startups">{"Explore startup "}<span aria-hidden="true">{"→"}</span></a>
-              </article>
-              <article className="startup-card">
-                <div className="startup-meta">
-                  <span className="startup-logo">{"CT"}</span>
-                  <span className="startup-status">{"Food Tech"}</span>
-                </div>
-                <h3>{"ChopTask"}</h3>
-                <p>{"A practical marketplace for local food and task services."}</p>
-                <a href="/startups">{"Explore startup "}<span aria-hidden="true">{"→"}</span></a>
-              </article>
-              <article className="startup-card">
-                <div className="startup-meta">
-                  <span className="startup-logo">{"CA"}</span>
-                  <span className="startup-status">{"Artificial Intelligence"}</span>
-                </div>
-                <h3>{"CedAI"}</h3>
-                <p>{"AI-powered tools designed to make everyday work more efficient."}</p>
-                <a href="/startups">{"Explore startup "}<span aria-hidden="true">{"→"}</span></a>
               </article>
               {"\r\n    "}
             </div>
@@ -414,6 +387,11 @@ export default function HomePage() {
                     <path d="M5 12h14M12 5l7 7-7 7"></path>
                   </svg>
                 </Link>
+                <div className="blog-actions" aria-label="Post engagement">
+                  <span aria-label="206 likes">♥ 206</span>
+                  <span aria-label="14 comments">◯ 14</span>
+                  <button type="button" aria-label="More options">•••</button>
+                </div>
                 {"\r\n      "}
               </div>
               {"\r\n\r\n      "}
@@ -448,6 +426,11 @@ export default function HomePage() {
                     <path d="M5 12h14M12 5l7 7-7 7"></path>
                   </svg>
                 </Link>
+                <div className="blog-actions" aria-label="Post engagement">
+                  <span aria-label="184 likes">♥ 184</span>
+                  <span aria-label="9 comments">◯ 9</span>
+                  <button type="button" aria-label="More options">•••</button>
+                </div>
                 {"\r\n      "}
               </div>
               {"\r\n\r\n      "}
@@ -482,6 +465,11 @@ export default function HomePage() {
                     <path d="M5 12h14M12 5l7 7-7 7"></path>
                   </svg>
                 </Link>
+                <div className="blog-actions" aria-label="Post engagement">
+                  <span aria-label="127 likes">♥ 127</span>
+                  <span aria-label="18 comments">◯ 18</span>
+                  <button type="button" aria-label="More options">•••</button>
+                </div>
                 {"\r\n      "}
               </div>
               <div className="blog-card">
@@ -506,6 +494,11 @@ export default function HomePage() {
                     <path d="M5 12h14M12 5l7 7-7 7"></path>
                   </svg>
                 </Link>
+                <div className="blog-actions" aria-label="Post engagement">
+                  <span aria-label="98 likes">♥ 98</span>
+                  <span aria-label="7 comments">◯ 7</span>
+                  <button type="button" aria-label="More options">•••</button>
+                </div>
               </div>
               <div className="blog-card">
                 <div className="blog-image" role="img" aria-label="GIIT marketplace">
@@ -529,6 +522,11 @@ export default function HomePage() {
                     <path d="M5 12h14M12 5l7 7-7 7"></path>
                   </svg>
                 </Link>
+                <div className="blog-actions" aria-label="Post engagement">
+                  <span aria-label="76 likes">♥ 76</span>
+                  <span aria-label="11 comments">◯ 11</span>
+                  <button type="button" aria-label="More options">•••</button>
+                </div>
               </div>
               <div className="blog-card">
                 <div className="blog-image" role="img" aria-label="GIIT founder guide">
@@ -552,6 +550,11 @@ export default function HomePage() {
                     <path d="M5 12h14M12 5l7 7-7 7"></path>
                   </svg>
                 </Link>
+                <div className="blog-actions" aria-label="Post engagement">
+                  <span aria-label="63 likes">♥ 63</span>
+                  <span aria-label="5 comments">◯ 5</span>
+                  <button type="button" aria-label="More options">•••</button>
+                </div>
               </div>
               {"\r\n\r\n    "}
             </div>
