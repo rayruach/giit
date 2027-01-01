@@ -521,7 +521,7 @@ button.hire-profile-contact{padding:0;border:0;background:transparent;font:inher
 .partner-heading>p:last-child{max-width:58ch;margin:0 auto;color:var(--mute);font-size:14px}
 .partner-eyebrow{color:#094886;font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase}
 .marquee-wrap{padding:72px 0;background:linear-gradient(180deg,#fff 0%,#f8fafc 100%)}
-.marquee-wrap-full{width:100vw;margin-left:calc(50% - 50vw);margin-right:calc(50% - 50vw)}
+.marquee-wrap-full{width:100vw;margin-left:calc(50% - 50vw);margin-right:0}
 .marquee-wrap .marquee-rows{display:grid;gap:18px}
 .marquee-wrap .marquee-row{display:flex;gap:18px;animation:giit-marquee-left 32s linear infinite;width:max-content;will-change:transform}
 .marquee-wrap .marquee-row.reverse{animation-name:giit-marquee-right}
