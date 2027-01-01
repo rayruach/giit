@@ -1,4 +1,5 @@
 import { PageScripts } from "@/components/page-scripts";
+import { FaqSection } from "@/components/faq-section";
 import Image from "next/image";
 import Link from "next/link";
 import { ScrollAutoplayVideo } from "./scroll-autoplay-video";
@@ -242,58 +243,7 @@ export default function HomePage() {
           </section>
           {"\r\n\r\n  "}
           {"\r\n  "}
-          <section className="more" id="faq">
-            {"\r\n    "}
-            <div className="faq-heading">
-              <div>
-                <p className="faq-eyebrow">{"Questions, answered"}</p>
-                <h2>{"Everything you need to get started"}</h2>
-              </div>
-              <p>{"Quick answers about building, workspace, funding and getting involved with GIIT."}</p>
-            </div>
-            {"\r\n    "}
-            <div className="faq-list">
-            <details>
-              <summary>{"Who is Go Invent It (GIIT) Lab for?"}</summary>
-              <p>{"Early-stage founders, engineers, designers, marketers, startups and skilled people across and beyond. If you are building something, there is a place for you here."}</p>
-            </details>
-            {"\r\n    "}
-            <details>
-              <summary>{"Do I need to be physically in South East Nigeria?"}</summary>
-              <p>{"No. The online platform includes AI tools, a marketplace, a talent queue and community access for anyone anywhere. Physical workspaces are available in Enugu, Anambra, Asaba, Port Harcourt and Abuja."}</p>
-            </details>
-            {"\r\n    "}
-            <details>
-              <summary>{"What can I sell on the marketplace?"}</summary>
-              <p>{"Software, web and mobile apps, templates, tools and hardware that you built. Listing is free for all GIIT members."}</p>
-            </details>
-            {"\r\n    "}
-            <details>
-              <summary>{"How does co-founder matching work?"}</summary>
-              <p>{"You apply with a short description of what you are building and what skills you need. The GIIT team reviews applications and makes warm introductions to compatible profiles within five business days."}</p>
-            </details>
-            {"\r\n    "}
-            <details>
-              <summary>{"How do I access funding?"}</summary>
-              <p>{"GIIT runs quarterly demo days where selected founders pitch to a panel of investors. Apply through the Funding page. Applications are free and open to all members."}</p>
-            </details>
-            {"\r\n    "}
-            <details>
-              <summary>{"Is there a free tier?"}</summary>
-              <p>{"Yes. You can join the community, browse the marketplace and use the AI Assistant (10 messages a day) for free. Upgrade to Builder or Studio for full access."}</p>
-            </details>
-            {"\r\n    "}
-            <details>
-              <summary>{"Where are the physical hubs?"}</summary>
-              <p>
-                {"Enugu, Awka, Nnewi (Anambra State), Asaba, Port Harcourt and Abuja. See "}
-                <Link href="/spaces" style={{ color: "#094886", textDecoration: "underline" }}>{"Workspaces"}</Link>
-                {" for details and pricing."}
-              </p>
-            </details>
-            </div>
-            {"\r\n  "}
-          </section>
+          <FaqSection />
           {"\r\n\r\n  "}
           {"\r\n  "}
           <div className="partners-section partners-section-full">
