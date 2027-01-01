@@ -186,20 +186,10 @@ export default function CampusPage() {
             <span className="campus-guide-format">Explore centers inside campus</span>
             <h2 id="campus-overview-title">Find facilities and campus centers</h2>
             <p className="section-summary">
-              Use the campus pills to jump to a place, or select a center on
-              the map to view its contact details and directions.
+              Select a center on the map to view its contact details and directions.
             </p>
           </div>
         </div>
-
-        <nav className="campus-quick-nav" aria-label="Campus places">
-          {campusZones.map((zone) => (
-            <a href={`#campus-modal-${zone.mapId}`} key={zone.mapId}>
-              {zone.title}
-            </a>
-          ))}
-        </nav>
-
       </section>
 
       <section className="campus-location" aria-labelledby="campus-location-title">
@@ -213,59 +203,16 @@ export default function CampusPage() {
         </div>
         <div className="campus-map" aria-label="Suggested campus headquarters map">
           <div className="campus-map-label">Technology residency campus</div>
-          <a className="campus-map-building campus-map-admin" href="#campus-modal-admin">
-            <strong>Administrative building</strong>
-            <span>Reception &amp; enquiries</span>
-          </a>
-          <a className="campus-map-building campus-map-eatery" href="#campus-modal-eatery">
-            <strong>Restaurant / eatery</strong>
-          </a>
-          <a className="campus-map-building campus-map-banks" href="#campus-modal-banks">
-            <strong>Banks</strong>
-          </a>
-          <a className="campus-map-building campus-map-departments" href="#campus-modal-departments">
-            <strong>Departments</strong>
-            <span>Programme &amp; service offices</span>
-          </a>
-          <a className="campus-map-building campus-map-support" href="#campus-modal-support">
-            <strong>Reception &amp; visitor services</strong>
-            <span>Information desk</span>
-          </a>
-          <a className="campus-map-building campus-map-rooms" href="#campus-modal-rooms">
-            <strong>Meeting &amp; conference rooms</strong>
-          </a>
-          <a className="campus-map-building campus-map-it" href="#campus-modal-it">
-            <strong>IT &amp; technical support</strong>
-          </a>
-          <a className="campus-map-building campus-map-library" href="#campus-modal-library">
-            <strong>Library / resource centre</strong>
-          </a>
-          <a className="campus-map-building campus-map-security" href="#campus-modal-security">
-            <strong>Security &amp; information</strong>
-          </a>
-          <a className="campus-map-building campus-map-student-support" href="#campus-modal-student-support">
-            <strong>Student support office</strong>
-          </a>
-          <a className="campus-map-building campus-map-facilities" href="#campus-modal-facilities">
-            <strong>Restrooms &amp; accessibility</strong>
-          </a>
-          <a className="campus-map-building campus-map-parking" href="#campus-modal-parking">
-            <strong>Parking &amp; pickup area</strong>
-          </a>
-          <a
-            className="campus-map-building campus-map-residential-incubator"
-            href="#campus-modal-residential-incubator"
-          >
-            <strong>Residential &amp; campus incubators</strong>
-            <span>Hostels, shared houses &amp; live/work founder spaces</span>
-          </a>
-          <a
-            className="campus-map-building campus-map-admission"
-            href="#campus-modal-admission"
-          >
-            <strong>Campus admission office</strong>
-            <span>Technology residency applications &amp; enrolment</span>
-          </a>
+          {campusZones.map((zone) => (
+            <a
+              className={`campus-map-building campus-map-${zone.mapId}`}
+              href={`#campus-modal-${zone.mapId}`}
+              key={zone.mapId}
+            >
+              <strong>{zone.title}</strong>
+              <span>{zone.support}</span>
+            </a>
+          ))}
           <div className="campus-map-path">Visitor route</div>
         </div>
       </section>
