@@ -19,7 +19,7 @@ type MenuLink = {
 
 const buildLinks: MenuLink[] = [
   { href: "/build", label: "Incubation", description: "Move from idea to validated company" },
-  { href: "/match", label: "Co-founders", description: "Find people to build with" },
+  { href: "/match", label: "Co-founder match", description: "Find people to build with" },
   { href: "/startups", label: "Startup portfolio", description: "Explore companies in the ecosystem" },
 ];
 
