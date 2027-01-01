@@ -18,7 +18,7 @@ export default function BuyPage() {
           {"\r\n    "}
           <h1>{"Marketplace"}</h1>
           {"\r\n    "}
-          <p>{"Browse software, tools and hardware built by Go Invent It startups."}</p>
+          <p>{"Buy products and services from startups built in the GIIT ecosystem."}</p>
           {"\r\n  "}
         </div>
         {"\r\n\r\n  "}
