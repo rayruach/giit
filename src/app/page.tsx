@@ -9,51 +9,16 @@ export function generateMetadata() {
   return getPageMetadata("home");
 }
 
-const partnerIconShapes = {
-  sparkle: <path d="m12 3 2.1 6.9L21 12l-6.9 2.1L12 21l-2.1-6.9L3 12l6.9-2.1L12 3Z" />,
-  heart: <path d="M20.8 8.7c0 5.2-8.8 10.1-8.8 10.1S3.2 13.9 3.2 8.7a4.4 4.4 0 0 1 8.8 0 4.4 4.4 0 0 1 8.8 0Z" />,
-  circuit: <><rect x="5" y="5" width="14" height="14" rx="3" /><path d="M9 2v3m6-3v3M9 19v3m6-3v3M2 9h3m14 0h3M2 15h3m14 0h3M9 10h6v4H9z" /></>,
-  network: <><circle cx="12" cy="12" r="3" /><circle cx="5" cy="5" r="2" /><circle cx="19" cy="5" r="2" /><circle cx="5" cy="19" r="2" /><circle cx="19" cy="19" r="2" /><path d="m7 7 3 3m7-3-3 3m-7 7 3-3m7 3-3-3" /></>,
-  bulb: <><path d="M9 18h6m-5 3h4m-5-6.5a7 7 0 1 1 6 0c-.8.6-1 1.4-1 2.5h-4c0-1.1-.2-1.9-1-2.5Z" /><path d="M12 3v2m8 7h-2M6 12H4m13.7-5.7-1.4 1.4M7.7 7.7 6.3 6.3" /></>,
-  growth: <><path d="M4 19V5m0 14h17" /><path d="m7 15 4-4 3 2 6-7m-5 0h5v5" /></>,
-  flower: <><circle cx="12" cy="12" r="2.5" /><path d="M12 3.5c2.4 0 3.3 3 1.4 4.5M20.5 8c1.2 2.1-.8 4.5-3.1 3.5m3.1 4.5c-1.2 2.1-4.3 1.7-4.5-.8m-4 5.3c-2.4 0-3.3-3-1.4-4.5M3.5 16c-1.2-2.1.8-4.5 3.1-3.5M3.5 8c1.2-2.1 4.3-1.7 4.5.8" /></>,
-  city: <><path d="M3 21h18M5 21V9l5-3v15m0-11 5-3v14m0-10 4-2v12" /><path d="M7.5 11h.01m0 3h.01m4-2h.01m0 3h.01m4-2h.01m0 3h.01" /></>,
-};
-
 const partners = [
-  { name: "Cedeed Innovations", icon: "sparkle" },
-  { name: "Ball Hard Foundation", icon: "heart" },
-  { name: "TechNigeria", icon: "circuit" },
-  { name: "Anambra Tech Hub", icon: "network" },
-  { name: "Enugu Founders", icon: "bulb" },
-  { name: "SE Investors Network", icon: "growth" },
-  { name: "Nnewi Innovation", icon: "flower" },
-  { name: "Build Africa", icon: "city" },
+  "Cedeed Innovations",
+  "Ball Hard Foundation",
+  "TechNigeria",
+  "Anambra Tech Hub",
+  "Enugu Founders",
+  "SE Investors Network",
+  "Nnewi Innovation",
+  "Build Africa",
 ] as const;
-
-function PartnerTrack({ reverse = false, decorative = false }: { reverse?: boolean; decorative?: boolean }) {
-  return (
-    <div className={`marquee-track marquee-row${reverse ? " reverse" : ""}`} aria-hidden={decorative || undefined}>
-      {[...partners, ...partners].map((partner, index) => (
-        <div className="partner-logo" aria-hidden={decorative || index >= partners.length || undefined} key={`${partner.name}-${index}`}>
-          <span className="partner-symbol" aria-hidden="true">
-            <svg
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="1.7"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-            >
-              {partnerIconShapes[partner.icon]}
-            </svg>
-          </span>
-          <span className="partner-name">{partner.name}</span>
-        </div>
-      ))}
-    </div>
-  );
-}
 
 export default function HomePage() {
   return (
@@ -332,17 +297,21 @@ export default function HomePage() {
           </section>
           {"\r\n\r\n  "}
           {"\r\n  "}
-          <div className="marquee-wrap marquee-wrap-full">
+          <div className="partners-section partners-section-full">
             {"\r\n    "}
             <div className="partner-heading">
               <p className="partner-eyebrow">{"Built together"}</p>
-              <h2>{"Trusted by founders and partners across Nigeria"}</h2>
+              <h2>{"Meet our partners"}</h2>
               <p>{"A growing network of builders, organisations and communities advancing innovation."}</p>
             </div>
             {"\r\n    "}
-            <div className="marquee-rows">
-              <PartnerTrack />
-              <PartnerTrack reverse decorative />
+            <div className="partners-grid">
+              {partners.map((partner) => (
+                <div className="partner-logo" key={partner}>
+                  <span className="partner-symbol" aria-hidden="true">GIIT</span>
+                  <span className="partner-name">{partner}</span>
+                </div>
+              ))}
             </div>
             {"\r\n  "}
           </div>
