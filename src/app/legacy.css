@@ -56,21 +56,13 @@ nav>a:hover,nav>a[aria-current="page"]{border-color:#094886}
 
 /* ── Action buttons ───────────────────────────────────────── */
 .act{display:flex;gap:8px;align-items:center;flex-shrink:0}
-.btn{display:inline-block;border:1.5px solid #094886;border-radius:999px;padding:11px 18px;font:700 14px Sora,system-ui,sans-serif;color:#094886;background:transparent;cursor:pointer;letter-spacing:-.01em;transition:background .15s ease,border-color .15s ease,color .15s ease;white-space:nowrap}
+.btn{display:inline-block;border:1.5px solid #094886;border-radius:9999px;padding:11px 18px;font:700 14px Sora,system-ui,sans-serif;color:#094886;background:transparent;cursor:pointer;letter-spacing:-.01em;transition:background .15s ease,border-color .15s ease,color .15s ease;white-space:nowrap}
 .btn:hover{transform:none;background:#eef4fa;border-color:#06396a;color:#06396a;box-shadow:none}
 .btn:active{transform:none;box-shadow:none}
 .ghost{background:var(--card);color:#094886;border:1.5px solid #94b4d2}
 .ghost:hover{background:#eef4fa;border-color:#094886;box-shadow:none}
 .btn-link{display:inline-flex;align-items:center;gap:5px;padding:0;border:0;background:none;color:#094886;font:700 13px Sora,system-ui,sans-serif;text-decoration:none}
 .btn-link:hover{text-decoration:underline;text-underline-offset:3px}
-
-button,.btn,button.btn{
-  border-radius:999px;
-}
-
-button:not(.faq-tabs button):not(.chat-toggle):not(.icon):not(.match-dialog-close):not(.match-apply-card){
-  border-radius:999px;
-}
 .icon{width:40px;height:40px;display:grid;place-items:center;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;transition:border-color .2s;flex-shrink:0}
 .icon:hover{border-color:#094886}
 svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
