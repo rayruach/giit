@@ -61,6 +61,8 @@ nav>a:hover,nav>a[aria-current="page"]{border-color:#094886}
 .btn:active{transform:none;box-shadow:none}
 .ghost{background:var(--card);color:var(--ink);border:1px solid var(--line)}
 .ghost:hover{box-shadow:0 8px 24px #100c2e14}
+.btn-link{display:inline-flex;align-items:center;gap:5px;padding:0;border:0;background:none;color:#094886;font:700 13px Sora,system-ui,sans-serif;text-decoration:none}
+.btn-link:hover{text-decoration:underline;text-underline-offset:3px}
 .icon{width:40px;height:40px;display:grid;place-items:center;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;transition:border-color .2s;flex-shrink:0}
 .icon:hover{border-color:#094886}
 svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
@@ -215,6 +217,8 @@ h2{font-size:clamp(26px,4vw,44px);letter-spacing:-.02em;line-height:1.15;margin-
 .glow .btn{background:#fff;color:#094886}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
 .chips span{border:1px solid currentColor;border-radius:99px;padding:4px 12px;font-size:12px;opacity:.85}
+.tile:not(.glow) .chips span{border-color:#dbe4ec;background:#f8fafc;color:#576579;opacity:1}
+.tile.glow .chips span{border-color:#ffffff66;background:#ffffff12;color:#fff}
 
 @media(max-width:820px){
   .founder-journey-heading{display:block}

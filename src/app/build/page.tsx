@@ -28,7 +28,7 @@ export default function BuildPage() {
             {"\r\n      "}
             <h2>{"Everything you need to build your startup."}</h2>
             {"\r\n      "}
-            <p>{"Desks, co-founders, classes, funding and a marketplace — in one place built for early-stage founders."}</p>
+            <p>{"Find desks, co-founders, classes, funding opportunities and a marketplace in one place."}</p>
             {"\r\n      "}
             <div className="perks">
               {"\r\n        "}
@@ -614,7 +614,7 @@ export default function BuildPage() {
             {"\r\n      "}
             <h2>{"You're in."}</h2>
             {"\r\n      "}
-            <p>{"Welcome to Go Invent It It. We'll be in touch shortly with next steps."}</p>
+            <p>{"Welcome to Go Invent It. We will contact you with the next steps."}</p>
             {"\r\n      "}
             <div style={{ display: "flex", gap: "12px", flexWrap: "wrap", justifyContent: "center", marginTop: "8px" }}>
               {"\r\n        "}

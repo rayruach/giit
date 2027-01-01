@@ -28,9 +28,9 @@ export default function AboutPage() {
           {"\r\n    "}
           <div className="about-page-hero-content">
             {"\r\n      "}
-            <h1>{"The talent is here. The infrastructure wasn't."}</h1>
+            <h1>{"Great talent needs a place to build."}</h1>
             {"\r\n      "}
-            <p>{"South East Nigeria produces exceptional engineers, designers and builders. GIIT brings that talent together with workspace, people, funding connections and a market to grow from."}</p>
+            <p>{"South East Nigeria has great engineers, designers and builders. GIIT gives them a place to work, find teammates, access funding and reach customers."}</p>
             {"\r\n      "}
           </div>
           {"\r\n  "}
@@ -86,7 +86,7 @@ export default function AboutPage() {
               {"\r\n        "}
               <h3>{"Build the enabling environment South East Nigeria's founders deserve"}</h3>
               {"\r\n        "}
-              <p>{"To create a permanent, physical and digital platform where the most talented builders in have everything they need to start, grow and compete globally — without leaving home."}</p>
+              <p>{"Build a permanent physical and digital platform that gives talented builders everything they need to start, grow and compete globally."}</p>
               {"\r\n      "}
             </div>
             {"\r\n      "}
@@ -97,7 +97,7 @@ export default function AboutPage() {
               {"\r\n        "}
               <h3>{"as a recognised name in global technology"}</h3>
               {"\r\n        "}
-              <p>{"A future where technology companies founded in Enugu, Awka, Nnewi, Asaba and Port Harcourt compete on the world stage — and where GIIT is the institution that made it possible."}</p>
+              <p>{"Technology companies founded in Enugu, Awka, Nnewi, Asaba and Port Harcourt will compete globally, supported by GIIT."}</p>
               {"\r\n      "}
             </div>
             {"\r\n    "}

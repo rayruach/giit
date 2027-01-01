@@ -17,7 +17,7 @@ export default function SellPage() {
           {"\r\n    "}
           <h1>{"List your product"}</h1>
           {"\r\n    "}
-          <p>{"Add your software, tool or hardware to the Go Invent It marketplace. Free to list for hub founders."}</p>
+          <p>{"Add your software, tool or hardware to the Go Invent It marketplace. Listing is free for hub founders."}</p>
           {"\r\n  "}
         </div>
         {"\r\n\r\n  "}

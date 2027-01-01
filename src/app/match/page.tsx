@@ -16,9 +16,9 @@ export default function MatchPage() {
         {"\r\n  "}
         <div className="page-hero">
           {"\r\n    "}
-          <h1>{"Find the person who makes your idea unstoppable"}</h1>
+          <h1>{"Find the right person to build with"}</h1>
           {"\r\n    "}
-          <p>{"Tell us what you're building and what skills you need. We'll find you someone whose strengths fill your gaps."}</p>
+          <p>{"Tell us what you are building and what skills you need. We will help you find someone who complements your strengths."}</p>
           {"\r\n    "}
           <div className="row" style={{ marginTop: "28px" }}>
             {"\r\n      "}
@@ -46,7 +46,7 @@ export default function MatchPage() {
               {"\r\n        "}
               <h3>{"Tell us about your idea"}</h3>
               {"\r\n        "}
-              <p>{"Fill in a short form about what you're building, where you are, and what kind of co-founder you're looking for."}</p>
+              <p>{"Complete a short form about what you are building and the kind of co-founder you are looking for."}</p>
               {"\r\n      "}
             </div>
             {"\r\n      "}
@@ -61,7 +61,7 @@ export default function MatchPage() {
               {"\r\n        "}
               <h3>{"We find compatible profiles"}</h3>
               {"\r\n        "}
-              <p>{"Our team reviews your application and shortlists people whose skills, stage and working style complement yours."}</p>
+              <p>{"Our team reviews your application and suggests people whose skills, stage and working style complement yours."}</p>
               {"\r\n      "}
             </div>
             {"\r\n      "}

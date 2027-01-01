@@ -15,9 +15,9 @@ export default function FundingPage() {
         {"\r\n  "}
         <div className="page-hero">
           {"\r\n    "}
-          <h1>{"Get the capital to go from idea to company"}</h1>
+          <h1>{"Get funding to grow your company"}</h1>
           {"\r\n    "}
-          <p>{"Go Invent connects early-stage founders with investors, runs quarterly demo days, and helps you build a pitch that actually works."}</p>
+          <p>{"GIIT connects early-stage founders with investors, runs quarterly demo days and helps you prepare a clear pitch."}</p>
           {"\r\n    "}
           <div className="row" style={{ marginTop: "28px" }}>
             {"\r\n      "}
@@ -43,7 +43,7 @@ export default function FundingPage() {
               {"\r\n        "}
               <h3>{"Build your pitch"}</h3>
               {"\r\n        "}
-              <p>{"We work with you to sharpen your idea into a clear, honest pitch. No jargon, no fluff — just what your business does, who it helps, and why now."}</p>
+              <p>{"We help you explain what your business does, who it helps and why it matters now. Keep the pitch clear and honest."}</p>
               {"\r\n      "}
             </div>
             {"\r\n      "}

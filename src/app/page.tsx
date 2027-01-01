@@ -39,7 +39,7 @@ export default function HomePage() {
                 <span>{"Build the journey with us."}</span>
               </h1>
               {"\r\n        "}
-              <p>{"Go Invent It (GIIT) Lab gives early-stage founders a desk, a co-founder, funding, and a marketplace. All in one place."}</p>
+              <p>{"Go Invent It (GIIT) Lab gives early-stage founders a workspace, a co-founder, funding opportunities and a marketplace. Everything is in one place."}</p>
               {"\r\n        "}
               <div className="row">
                 {"\r\n          "}
@@ -77,7 +77,7 @@ export default function HomePage() {
           {"\r\n  "}
           {"\r\n  "}
           <h2 id="paths">{"Choose your starting point"}</h2>
-          <p className="section-summary blog-summary">{"Build a company, learn a skill, find people, reach customers or access capital."}</p>
+          <p className="section-summary blog-summary">{"Build a company, learn a skill, find people, reach customers or access funding."}</p>
           {"\r\n  "}
           <div className="bento">
             {"\r\n    "}
@@ -89,7 +89,7 @@ export default function HomePage() {
               {"\r\n      "}
               <h3>{"Build"}</h3>
               {"\r\n      "}
-              <p>{"Turn an idea into a company, with people around you."}</p>
+              <p>{"Turn an idea into a company with the right people around you."}</p>
               {"\r\n      "}
               <div className="chips">
                 <span>{"Join a class"}</span>
@@ -111,7 +111,7 @@ export default function HomePage() {
               {"\r\n      "}
               <h3>{"Sell"}</h3>
               {"\r\n      "}
-              <p>{"List the software, tools or hardware you built so buyers can find it."}</p>
+              <p>{"List the software, tools or hardware you built so buyers can find them."}</p>
               {"\r\n      "}
               <Link className="btn" href="/sell">{"List a product"}</Link>
               {"\r\n    "}
@@ -125,7 +125,7 @@ export default function HomePage() {
               {"\r\n      "}
               <h3>{"Buy"}</h3>
               {"\r\n      "}
-              <p>{"Discover and purchase ready-made apps, templates and tech built here."}</p>
+              <p>{"Discover ready-made apps, templates and technology built by the GIIT community."}</p>
               {"\r\n      "}
               <Link className="btn" href="/buy">{"Find a product"}</Link>
               {"\r\n    "}
@@ -140,7 +140,7 @@ export default function HomePage() {
               {"\r\n      "}
               <h3>{"Hire Talent"}</h3>
               {"\r\n      "}
-              <p>{"Create a skill account, join the queue and match with startups."}</p>
+              <p>{"Create a talent profile, join the queue and meet startups that need your skills."}</p>
               {"\r\n      "}
               <div className="chips">
                 <span>{"1. Create account"}</span>
@@ -308,7 +308,7 @@ export default function HomePage() {
                 {"\r\n        "}
                 <p className="blog-excerpt">{"Nadia joined GIIT with a spreadsheet and an idea. Six months later she had 500 paying customers and a team of four. Here's what actually worked."}</p>
                 {"\r\n        "}
-                <Link className="blog-read" href="/updates">
+                <Link className="btn-link" href="/updates">
                   {"Read more "}
                   <svg viewBox="0 0 24 24" style={{ width: "14px", height: "14px", stroke: "#094886", fill: "none" }}>
                     <path d="M5 12h14M12 5l7 7-7 7"></path>
@@ -347,7 +347,7 @@ export default function HomePage() {
                 {"\r\n        "}
                 <p className="blog-excerpt">{"The platform now ships with built-in AI chat, video conferencing, a talent queue and a marketplace. Version 1.0 is here."}</p>
                 {"\r\n        "}
-                <Link className="blog-read" href="/updates">
+                <Link className="btn-link" href="/updates">
                   {"Read more "}
                   <svg viewBox="0 0 24 24" style={{ width: "14px", height: "14px", stroke: "#094886", fill: "none" }}>
                     <path d="M5 12h14M12 5l7 7-7 7"></path>
@@ -386,7 +386,7 @@ export default function HomePage() {
                 {"\r\n        "}
                 <p className="blog-excerpt">{"Five startups will pitch live to investors. Applications are free and close Friday 7 February. Spectators are welcome."}</p>
                 {"\r\n        "}
-                <Link className="blog-read" href="/updates">
+                <Link className="btn-link" href="/updates">
                   {"Read more "}
                   <svg viewBox="0 0 24 24" style={{ width: "14px", height: "14px", stroke: "#094886", fill: "none" }}>
                     <path d="M5 12h14M12 5l7 7-7 7"></path>
@@ -415,7 +415,7 @@ export default function HomePage() {
                 <p className="blog-excerpt">
                   {"Engineers, designers, marketers and operators are joining the GIIT community to build, collaborate and grow."}
                 </p>
-                <Link className="blog-read" href="/updates">
+                <Link className="btn-link" href="/updates">
                   {"Read more "}
                   <svg viewBox="0 0 24 24" style={{ width: "14px", height: "14px", stroke: "#094886", fill: "none" }}>
                     <path d="M5 12h14M12 5l7 7-7 7"></path>
@@ -443,7 +443,7 @@ export default function HomePage() {
                 <p className="blog-excerpt">
                   {"Founders can list software, templates, tools and hardware, while buyers browse products built by the ecosystem."}
                 </p>
-                <Link className="blog-read" href="/updates">
+                <Link className="btn-link" href="/updates">
                   {"Read more "}
                   <svg viewBox="0 0 24 24" style={{ width: "14px", height: "14px", stroke: "#094886", fill: "none" }}>
                     <path d="M5 12h14M12 5l7 7-7 7"></path>
@@ -471,7 +471,7 @@ export default function HomePage() {
                 <p className="blog-excerpt">
                   {"Start with a real customer problem, speak with the people who experience it and test your assumptions before you build."}
                 </p>
-                <Link className="blog-read" href="/updates">
+                <Link className="btn-link" href="/updates">
                   {"Read more "}
                   <svg viewBox="0 0 24 24" style={{ width: "14px", height: "14px", stroke: "#094886", fill: "none" }}>
                     <path d="M5 12h14M12 5l7 7-7 7"></path>

@@ -16,9 +16,9 @@ export default function ClassesPage() {
         {"\r\n  "}
         <div className="page-hero">
           {"\r\n    "}
-          <h1>{"Learn the skills that actually matter when building"}</h1>
+          <h1>{"Learn the skills founders need"}</h1>
           {"\r\n    "}
-          <p>{"Short, practical courses taught by founders and operators. No fluff, no theory — just what works."}</p>
+          <p>{"Take short, practical courses taught by founders and operators. Learn useful skills you can apply right away."}</p>
           {"\r\n  "}
         </div>
         {"\r\n\r\n  "}
