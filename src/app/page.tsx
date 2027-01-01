@@ -334,7 +334,11 @@ export default function HomePage() {
           {"\r\n  "}
           <div className="marquee-wrap">
             {"\r\n    "}
-            <div className="marquee-label">{"Trusted by founders and partners across Nigeria"}</div>
+            <div className="partner-heading">
+              <p className="partner-eyebrow">{"Built together"}</p>
+              <h2>{"Trusted by founders and partners across Nigeria"}</h2>
+              <p>{"A growing network of builders, organisations and communities advancing innovation."}</p>
+            </div>
             {"\r\n    "}
             <div className="marquee-rows">
               <PartnerTrack />

@@ -516,10 +516,20 @@ button.hire-profile-contact{padding:0;border:0;background:transparent;font:inher
 }
 
 .nav-drop-menu a>svg{display:block;width:20px;height:20px;stroke:#094886;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;fill:none;flex-shrink:0}
+.partner-heading{max-width:700px;margin:0 auto 34px;padding:0 20px;text-align:center}
+.partner-heading h2{margin:8px 0 12px;font-size:clamp(28px,4vw,42px)}
+.partner-heading>p:last-child{max-width:58ch;margin:0 auto;color:var(--mute);font-size:14px}
+.partner-eyebrow{color:#094886;font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase}
+.marquee-wrap{padding:72px 0;background:linear-gradient(180deg,#fff 0%,#f8fafc 100%)}
 .marquee-wrap .marquee-rows{display:grid;gap:18px}
-.marquee-wrap .marquee-row{display:flex;gap:60px;animation:giit-marquee-left 32s linear infinite;width:max-content;will-change:transform}
+.marquee-wrap .marquee-row{display:flex;gap:18px;animation:giit-marquee-left 32s linear infinite;width:max-content;will-change:transform}
 .marquee-wrap .marquee-row.reverse{animation-name:giit-marquee-right}
 .marquee-wrap:hover .marquee-row{animation-play-state:paused}
+.marquee-wrap .partner-logo{width:210px;min-height:96px;flex-direction:row;gap:12px;padding:18px 20px;border:1px solid #dbe4ec;border-radius:16px;background:#fff;box-shadow:0 8px 24px #071a2b08;opacity:.72;filter:none;text-align:left}
+.marquee-wrap .partner-logo .partner-symbol{width:36px;height:36px;color:#094886}
+.marquee-wrap .partner-logo .partner-symbol svg{width:28px;height:28px}
+.marquee-wrap .partner-logo .partner-name{font-size:13px;line-height:1.35;text-align:left}
+.marquee-wrap .partner-logo:hover{opacity:1;border-color:#94b4d2;box-shadow:0 12px 30px #071a2b12}
 @keyframes giit-marquee-left{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 @keyframes giit-marquee-right{from{transform:translateX(-50%)}to{transform:translateX(0)}}
 @media(prefers-reduced-motion:reduce){
