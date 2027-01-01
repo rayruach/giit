@@ -175,69 +175,6 @@ export default function MatchPage() {
           </div>
           {"\r\n  "}
         </section>
-        {"\r\n\r\n  "}
-        <section className="section" id="apply">
-          {"\r\n    "}
-          <div className="apply-layout">
-            {"\r\n      "}
-            <div className="apply-side">
-              {"\r\n        "}
-              <h2>{"Apply for matching"}</h2>
-              {"\r\n        "}
-              <p>{"Tell us what you're building and what you need. We'll review your application and come back to you within five business days."}</p>
-              {"\r\n      "}
-            </div>
-            {"\r\n      "}
-            <form className="demo">
-              {"\r\n        "}
-              <label>
-                {"Your name"}
-                <input required={true} autoComplete="name" />
-              </label>
-              {"\r\n        "}
-              <label>
-                {"Email"}
-                <input type="email" required={true} autoComplete="email" />
-              </label>
-              {"\r\n        "}
-              <label>
-                {"Your main skill or role"}
-                <input required={true} placeholder="e.g. Full-stack engineer, marketer, designer" />
-              </label>
-              {"\r\n        "}
-              <label>
-                {"What skills do you need in a co-founder?"}
-                <textarea rows={2} required={true} placeholder="e.g. Business development, sales, operations"></textarea>
-              </label>
-              {"\r\n        "}
-              <label>
-                {"Describe your idea in one sentence"}
-                <textarea rows={2} required={true} placeholder="e.g. A platform that helps small farmers in Nigeria sell directly to buyers."></textarea>
-              </label>
-              {"\r\n        "}
-              <label>
-                {"Stage\r\n          "}
-                <select>
-                  {"\r\n            "}
-                  <option>{"Idea"}</option>
-                  {"\r\n            "}
-                  <option>{"MVP"}</option>
-                  {"\r\n            "}
-                  <option>{"Early revenue"}</option>
-                  {"\r\n          "}
-                </select>
-                {"\r\n        "}
-              </label>
-              {"\r\n        "}
-              <button className="btn">{"Apply for matching"}</button>
-              {"\r\n        "}
-              <p role="status"></p>
-              {"\r\n      "}
-            </form>
-            {"\r\n    "}
-          </div>
-          {"\r\n  "}
-        </section>
         {"\r\n"}
       </main>
       {"\r\n\r\n\r\n\r\n"}
