@@ -595,8 +595,8 @@ button.hire-profile-contact{padding:0;border:0;background:transparent;font:inher
 .blog-tag{order:3;width:fit-content;padding:4px 10px;border-radius:99px;background:#eef4fa;color:#094886;font-size:11px;font-weight:700}
 .blog-title{order:4;font-size:18px;font-weight:800;line-height:1.35}
 .blog-excerpt{order:5;font-size:14px;line-height:1.55}
-.blog-read{order:6;width:fit-content;color:#094886;font-size:13px;font-weight:700}
-.blog-actions{order:7;display:flex;align-items:center;gap:18px;padding-top:14px;border-top:1px solid var(--line);color:var(--mute);font-size:13px}
+.blog-read{order:7;margin-top:auto;width:fit-content;color:#094886;font-size:13px;font-weight:700}
+.blog-actions{order:8;display:flex;align-items:center;gap:18px;padding-top:14px;border-top:1px solid var(--line);color:var(--mute);font-size:13px}
 .blog-actions button{margin-left:auto;border:0;background:none;color:var(--mute);font-size:16px;cursor:pointer}
 @media(max-width:820px){
   .blog-grid{grid-template-columns:1fr}
