@@ -514,6 +514,22 @@ dialog.attend-modal{
 .hire-preview-label{color:var(--mute);font-size:11px;font-weight:700}
 .hire-profile-category{margin:0;color:#094886;font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase}
 .hire-profile-card h3{font-size:17px;line-height:1.35}
+
+.match-apply-card{min-height:320px;align-items:flex-start;justify-content:center;text-align:left;border:1.5px dashed #94b4d2;background:#f8fafc;color:var(--ink);cursor:pointer}
+.match-apply-card:hover{border-color:#094886;background:#eef4fa}
+.match-apply-icon{display:grid;width:48px;height:48px;place-items:center;border-radius:50%;background:#094886;color:#fff;font-size:26px;font-weight:400}
+.match-apply-card strong{font-size:20px}
+.match-apply-card>span:not(.match-apply-icon){color:var(--mute);font-size:14px;line-height:1.6}
+.match-apply-card .match-apply-action{color:#094886!important;font-weight:700}
+.match-apply-dialog{width:min(560px,calc(100vw - 32px));margin:auto;padding:30px;border:1px solid var(--line);border-radius:24px;background:#fff;color:var(--ink)}
+.match-apply-dialog::backdrop{background:#071a2baa;backdrop-filter:blur(4px)}
+.match-dialog-close{position:absolute;top:16px;right:16px;width:34px;height:34px;border:1px solid var(--line);border-radius:50%;background:#fff;color:var(--ink);font-size:22px;cursor:pointer}
+.match-dialog-eyebrow{color:#094886;font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase}
+.match-apply-dialog h2{margin:6px 0 8px;font-size:28px}
+.match-apply-dialog>p:not(.match-dialog-eyebrow){color:var(--mute)}
+.match-dialog-form{display:grid;gap:14px;margin-top:22px}
+.match-dialog-form label{display:grid;gap:6px;font-size:13px;font-weight:700}
+.match-dialog-form input,.match-dialog-form textarea,.match-dialog-form select{width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);font:inherit;font-size:14px}
 .hire-profile-summary{color:var(--mute);font-size:13px;line-height:1.6}
 .hire-profile-contact{margin-top:auto;color:#094886;font-size:13px;font-weight:700;text-decoration:underline;text-underline-offset:3px}
 button.hire-profile-contact{padding:0;border:0;background:transparent;font:inherit;cursor:pointer}
