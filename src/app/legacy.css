@@ -531,6 +531,11 @@ button.hire-profile-contact{padding:0;border:0;background:transparent;font:inher
 .account-footer{margin:20px 0 0;text-align:center;font-size:13px}
 .account-footer a,.video-help a,.ai-chat-sidebar-footer a{color:#094886;text-decoration:underline;text-underline-offset:3px}
 
+.blog-card{overflow:hidden;padding:0 22px 22px!important}
+.blog-image{position:relative;height:190px;margin:0 -22px 4px;overflow:hidden;background:#071a2b}
+.blog-image img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .45s ease}
+.blog-card:hover .blog-image img{transform:scale(1.035)}
+
 .account-card.account-card-dashboard{width:min(100%,980px)}
 .account-card-dashboard .account-intro{max-width:70ch}
 .dashboard-topline{display:flex;align-items:flex-start;justify-content:space-between;gap:16px}

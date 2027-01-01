@@ -1,4 +1,5 @@
 import { PageScripts } from "@/components/page-scripts";
+import Image from "next/image";
 import Link from "next/link";
 import { ScrollAutoplayVideo } from "./scroll-autoplay-video";
 
@@ -356,6 +357,9 @@ export default function HomePage() {
             <div className="blog-grid">
               {"\r\n\r\n      "}
               <div className="blog-card">
+                <div className="blog-image" role="img" aria-label="GIIT founder workspace">
+                  <Image src="/hero-founders.jpg" alt="" fill sizes="(max-width: 820px) 100vw, 33vw" />
+                </div>
                 {"\r\n        "}
                 <div className="blog-card-top">
                   {"\r\n          "}
@@ -387,6 +391,9 @@ export default function HomePage() {
               </div>
               {"\r\n\r\n      "}
               <div className="blog-card">
+                <div className="blog-image" role="img" aria-label="GIIT platform workspace">
+                  <Image src="/hero-founders.jpg" alt="" fill sizes="(max-width: 820px) 100vw, 33vw" />
+                </div>
                 {"\r\n        "}
                 <div className="blog-card-top">
                   {"\r\n          "}
@@ -418,6 +425,9 @@ export default function HomePage() {
               </div>
               {"\r\n\r\n      "}
               <div className="blog-card">
+                <div className="blog-image" role="img" aria-label="GIIT community and demo day">
+                  <Image src="/hero-founders.jpg" alt="" fill sizes="(max-width: 820px) 100vw, 33vw" />
+                </div>
                 {"\r\n        "}
                 <div className="blog-card-top">
                   {"\r\n          "}
@@ -448,6 +458,9 @@ export default function HomePage() {
                 {"\r\n      "}
               </div>
               <div className="blog-card">
+                <div className="blog-image" role="img" aria-label="GIIT community members">
+                  <Image src="/hero-founders.jpg" alt="" fill sizes="(max-width: 820px) 100vw, 33vw" />
+                </div>
                 <div className="blog-card-top">
                   <div className="blog-avatar">{"GI"}</div>
                   <div className="blog-meta">
@@ -468,6 +481,9 @@ export default function HomePage() {
                 </Link>
               </div>
               <div className="blog-card">
+                <div className="blog-image" role="img" aria-label="GIIT marketplace">
+                  <Image src="/hero-founders.jpg" alt="" fill sizes="(max-width: 820px) 100vw, 33vw" />
+                </div>
                 <div className="blog-card-top">
                   <div className="blog-avatar">{"GI"}</div>
                   <div className="blog-meta">
@@ -488,6 +504,9 @@ export default function HomePage() {
                 </Link>
               </div>
               <div className="blog-card">
+                <div className="blog-image" role="img" aria-label="GIIT founder guide">
+                  <Image src="/hero-founders.jpg" alt="" fill sizes="(max-width: 820px) 100vw, 33vw" />
+                </div>
                 <div className="blog-card-top">
                   <div className="blog-avatar">{"GI"}</div>
                   <div className="blog-meta">
