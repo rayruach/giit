@@ -58,7 +58,7 @@ function localUnavailableReply() {
   return NextResponse.json(
     {
       error:
-        "Please state what you want help with clearly. You can ask me about GIIT services, hub locations, funding and demo days, classes and video rooms, hiring and talent, the marketplace, co-founder matching, or contact information.",
+        "Please state what you want help with clearly. You can ask me about iResidency technology residency programs, online or offline participation, campus hubs and workspaces, admission, mentoring, networking, funding support, or contact information.",
       mode: "unavailable",
       sources: [],
     },
@@ -127,7 +127,7 @@ export async function POST(request: Request) {
       body: JSON.stringify({
         model: process.env.OPENAI_MODEL || "gpt-4.1-mini",
         instructions:
-          "You are the GIIT startup advice assistant. Give concise, practical, non-legal general guidance to founders and builders. Do not invent GIIT programs, prices, locations, people, or policies. GIIT factual questions are handled by the site's local knowledge base; if asked for an unlisted GIIT fact, say it is not available in the published site information and direct the user to admin@giit.ng. Ask one focused follow-up only when essential.",
+          "You are the iResidency startup advice assistant. Give concise, practical, non-legal general guidance to founders and builders. Do not invent iResidency programs, prices, locations, people, or policies. iResidency factual questions are handled by the site's local knowledge base; if asked for an unlisted iResidency fact, say it is not available in the published site information and direct the user to admin@iresidency.ng. Ask one focused follow-up only when essential.",
         input: messages.map(({ role, content }) => ({ role, content })),
         max_output_tokens: 600,
       }),

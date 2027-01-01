@@ -11,9 +11,9 @@ type ChatMessage = {
 };
 
 const suggestions = [
-  "What does GIIT offer founders?",
-  "Who founded GIIT?",
-  "Where are the GIIT hubs?",
+  "What does iResidency offer founders?",
+  "Who founded iResidency?",
+  "Where are the iResidency hubs?",
   "How do I validate my startup idea?",
 ];
 
@@ -128,7 +128,7 @@ export function ChatClient() {
           <div className="ai-chat-brand">
             <div className="ai-chat-mark" aria-hidden="true">GI</div>
             <div>
-              <p className="ai-chat-eyebrow">GIIT Lab</p>
+              <p className="ai-chat-eyebrow">iResidency</p>
               <h2>Assistant</h2>
             </div>
           </div>
@@ -137,19 +137,19 @@ export function ChatClient() {
           </button>
           <div className="ai-chat-sidebar-note">
             <h3>What I can help with</h3>
-            <p>GIIT programs, locations, funding, classes, hiring, and marketplace details.</p>
+            <p>iResidency programs, locations, funding, classes, hiring, and marketplace details.</p>
             <p>General founder questions get practical AI guidance when available.</p>
           </div>
           <div className="ai-chat-sidebar-footer">
-            <Link href="/contact">Contact the GIIT team</Link>
+            <Link href="/contact">Contact the iResidency team</Link>
             <span>Conversations are not saved.</span>
           </div>
         </aside>
 
-        <section className="ai-chat-main" aria-label="GIIT assistant conversation">
+        <section className="ai-chat-main" aria-label="iResidency assistant conversation">
           <div className="ai-chat-topbar">
             <div>
-              <p className="ai-chat-eyebrow">GIIT knowledge + founder guidance</p>
+              <p className="ai-chat-eyebrow">iResidency knowledge + founder guidance</p>
               <h1>How can I help?</h1>
             </div>
             <button className="ai-chat-new mobile" type="button" onClick={startNewChat} disabled={isSending}>
@@ -162,7 +162,7 @@ export function ChatClient() {
               <div className="ai-chat-empty">
                 <div className="ai-chat-empty-mark" aria-hidden="true">✦</div>
                 <h2>Start with a question</h2>
-                <p>Ask about GIIT, or get general advice for building your startup.</p>
+                <p>Ask about iResidency, or get general advice for building your startup.</p>
                 <div className="ai-chat-suggestions">
                   {suggestions.map((suggestion) => (
                     <button
@@ -188,7 +188,7 @@ export function ChatClient() {
                   <div className="ai-chat-message-content">
                     {message.mode && message.mode !== "loading" && (
                       <span className="ai-chat-message-label">
-                        {message.mode === "ai" ? "Founder guidance" : message.mode === "error" ? "Notice" : "GIIT site"}
+                        {message.mode === "ai" ? "Founder guidance" : message.mode === "error" ? "Notice" : "iResidency site"}
                       </span>
                     )}
                     <p>{message.text}</p>
@@ -213,7 +213,7 @@ export function ChatClient() {
                 value={draft}
                 onChange={(event) => setDraft(event.target.value)}
                 onKeyDown={handleKeyDown}
-                placeholder="Ask a question about GIIT or your startup…"
+                placeholder="Ask a question about iResidency or your startup…"
                 aria-label="Your message"
                 rows={1}
                 maxLength={2000}
@@ -223,7 +223,7 @@ export function ChatClient() {
                 {isSending ? "…" : "Send"}
               </button>
             </form>
-            <p>GIIT facts come from published site information. AI guidance can be inaccurate; verify important decisions.</p>
+            <p>iResidency facts come from published site information. AI guidance can be inaccurate; verify important decisions.</p>
           </div>
         </section>
       </div>

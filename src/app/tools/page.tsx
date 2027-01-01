@@ -18,7 +18,7 @@ export default function ToolsPage() {
           {"\r\n    "}
           <h1>{"Tools"}</h1>
           {"\r\n    "}
-          <p>{"Built-in tools for every Go Invent member — collaborate, communicate and build without leaving the platform."}</p>
+          <p>{"Built-in tools for every iResidency member — collaborate, communicate and build without leaving the platform."}</p>
           {"\r\n  "}
         </div>
         {"\r\n\r\n  "}
@@ -50,7 +50,7 @@ export default function ToolsPage() {
               {"\r\n        "}
               <h3>{"AI Assistant"}</h3>
               {"\r\n        "}
-              <p>{"Ask anything — brainstorm ideas, draft pitch decks, write code, review your business plan. Powered by a large language model and built right into Go Invent It."}</p>
+              <p>{"Ask anything — brainstorm ideas, draft pitch decks, write code, review your business plan. Powered by a large language model and built right into iResidency."}</p>
               {"\r\n        "}
               <Link className="btn" href="/chat">{"Open AI Assistant"}</Link>
               {"\r\n      "}

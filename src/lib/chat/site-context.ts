@@ -9,42 +9,42 @@ type SiteDocument = {
 
 const curatedDocuments: SiteDocument[] = [
   {
-    title: "GIIT Lab overview",
+    title: "iResidency overview",
     path: "/",
     content:
-      "Go Invent It (GIIT) Lab is a connected entrepreneurship platform for validating ideas, building products, assembling teams, learning, reaching markets and accessing capital. It includes incubation, co-founder matching, classes, workspaces, talent, marketplace, funding opportunities, community and hub information.",
-    keywords: ["GIIT", "Go Invent It", "overview", "services", "founders", "startup"],
+      "iResidency is a technology incubation center offering online and offline technology residency programs. Residents can learn from their dashboard online or attend a listed iResidency hub offline. Hubs and workspaces provide physical desks, mentorship, collaboration, networking, accommodation options and incubation support.",
+    keywords: ["iResidency", "technology incubation", "technology residency", "online residency", "offline residency", "hub", "workspace"],
   },
   {
-    title: "GIIT founder",
+    title: "iResidency founder",
     path: "/about",
     content:
-      "Go Invent It (GIIT) Lab was founded by Raymond Arinze Jnr., also known as Raymond Ruach. The About page describes him as a software developer.",
+      "iResidency was founded by Raymond Arinze Jnr., also known as Raymond Ruach. The About page describes him as a software developer.",
     keywords: ["founder", "founders", "who", "Raymond", "Arinze", "Ruach"],
   },
   {
-    title: "GIIT hub locations",
+    title: "iResidency hub locations",
     path: "/spaces",
     content:
-      "The site lists hub information for Enugu, Awka, Nnewi, Asaba, Port Harcourt and Abuja. Some addresses are still marked as coming soon, so contact GIIT to confirm current availability and directions.",
+      "The site lists hub information for Enugu, Awka, Nnewi, Asaba, Port Harcourt and Abuja. Some addresses are still marked as coming soon, so contact iResidency to confirm current availability and directions.",
     keywords: ["hub", "hubs", "location", "locations", "where", "space", "workspace", "address", "cities"],
   },
   {
     title: "Funding and demo days",
     path: "/funding",
     content:
-      "GIIT runs quarterly investor demo days. Five startups are selected each round. Applications are free and open to GIIT members. Founders should explain their problem clearly, show a strong and complementary team, provide evidence of early traction, and explain the market opportunity. GIIT helps founders prepare a pitch and make warm introductions to investors whose stage and sector match.",
+      "iResidency runs quarterly investor demo days. Five startups are selected each round. Applications are free and open to iResidency members. Founders should explain their problem clearly, show a strong and complementary team, provide evidence of early traction, and explain the market opportunity. iResidency helps founders prepare a pitch and make warm introductions to investors whose stage and sector match.",
     keywords: ["funding", "investor", "investors", "demo", "pitch", "capital", "application", "traction", "team", "market", "problem"],
   },
   {
     title: "Hiring and talent",
     path: "/hire",
     content:
-      "The hire page includes illustrative profiles across technology, design, data and AI, marketing, media, sales, operations, finance, HR, legal, and wellness. The public page says applying for GIIT work is free and talent profiles cost ₦1,000 per week. The example profiles are not verified available people.",
+      "The hire page includes illustrative profiles across technology, design, data and AI, marketing, media, sales, operations, finance, HR, legal, and wellness. The public page says applying for iResidency work is free and talent profiles cost ₦1,000 per week. The example profiles are not verified available people.",
     keywords: ["hire", "hiring", "talent", "people", "profiles", "service", "cost", "price", "fee"],
   },
   {
-    title: "GIIT marketplace",
+    title: "iResidency marketplace",
     path: "/buy",
     content:
       "The marketplace is for software, apps, templates, tools, and hardware built by founders. Visitors can browse products on /buy; builders can list products on /sell.",
@@ -54,21 +54,21 @@ const curatedDocuments: SiteDocument[] = [
     title: "Co-founder matching",
     path: "/match",
     content:
-      "GIIT offers founder matching for people looking for technical or business co-founders. Visit /match for details.",
+      "iResidency offers founder matching for people looking for technical or business co-founders. Visit /match for details.",
     keywords: ["co-founder", "cofounder", "matching", "technical", "business", "partner"],
   },
   {
-    title: "GIIT class video rooms",
+    title: "iResidency class video rooms",
     path: "/video",
     content:
-      "To join a GIIT class video room, sign in with a verified GIIT account, ask staff to assign that account to the class, select the assigned class, and enter its 8-digit class code.",
+      "To join a iResidency class video room, sign in with a verified iResidency account, ask staff to assign that account to the class, select the assigned class, and enter its 8-digit class code.",
     keywords: ["video", "class", "code", "join", "account", "membership", "meeting"],
   },
   {
-    title: "GIIT contact information",
+    title: "iResidency contact information",
     path: "/contact",
     content:
-      "Email admin@giit.ng or call +234 810 760 4760. The listed address is 70 Old Onitsha Road, Nnewi, Anambra 453101. Listed office hours are Monday–Friday, 8am–6pm.",
+      "Email admin@iresidency.ng or call +234 810 760 4760. The listed address is 70 Old Onitsha Road, Nnewi, Anambra 453101. Listed office hours are Monday–Friday, 8am–6pm.",
     keywords: ["contact", "email", "phone", "address", "office", "hours", "visit"],
   },
   {
@@ -124,7 +124,7 @@ export function searchSiteKnowledge(query: string) {
   if (/^(hi|hello|hey|howdy|good morning|good afternoon|good evening)( there)?$/.test(normalizedQuery)) {
     return {
       reply:
-        "Hi! I can help with GIIT's services, hub locations, funding, hiring, co-founder matching, or marketplace. What would you like to know?",
+        "Hi! I can help with iResidency technology residency programs, online or offline participation, campus hubs and workspaces, admission, mentoring, networking, funding support, or contact information.",
       sources: [{ title: getOverview().title, path: getOverview().path }],
     };
   }
@@ -132,16 +132,16 @@ export function searchSiteKnowledge(query: string) {
   const queryTerms = [...new Set(tokenize(query))];
   if (queryTerms.length === 0) {
     return {
-      reply: `Hi! Ask me about GIIT's services, hubs, funding, hiring, or marketplace. ${getOverview().content}`,
+      reply: `Hi! Ask me about iResidency's services, hubs, funding, hiring, or marketplace. ${getOverview().content}`,
       sources: [{ title: getOverview().title, path: getOverview().path }],
     };
   }
 
   if (
     /\b(founder|founded)\b/.test(normalizedQuery) &&
-    /\b(giit|go invent it)\b/.test(normalizedQuery)
+    /\b(iResidency)\b/i.test(normalizedQuery)
   ) {
-    const founder = curatedDocuments.find((document) => document.title === "GIIT founder");
+    const founder = curatedDocuments.find((document) => document.title === "iResidency founder");
     if (founder) {
       return {
         reply: `${founder.title}: ${founder.content}`,
@@ -195,7 +195,7 @@ export function searchSiteKnowledge(query: string) {
   if (ranked.length === 0) {
     return {
       reply:
-        "Please state clearly what you want help with. I can answer questions about GIIT services, hub locations, funding and demo days, classes and video rooms, hiring and talent, the marketplace, co-founder matching, community, events, and contact information.",
+        "Please state clearly what you want help with. I can answer questions about iResidency technology residency programs, online or offline participation, campus hubs and workspaces, admission, mentoring, networking, funding support, community, events, and contact information.",
       sources: [],
     };
   }

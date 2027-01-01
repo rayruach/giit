@@ -163,7 +163,7 @@ export function AdminClassesClient() {
     <main className="admin-classes-page">
       <div className="admin-classes-heading">
         <div>
-          <p className="video-eyebrow">GIIT staff</p>
+          <p className="video-eyebrow">iResidency staff</p>
           <h1>Class access</h1>
           <p>Create classes, assign verified accounts, and share each class code securely.</p>
         </div>
@@ -212,7 +212,7 @@ export function AdminClassesClient() {
 
       {status && <p className="admin-classes-status" role="status">{status}</p>}
 
-      <section className="admin-class-list" aria-label="GIIT classes">
+      <section className="admin-class-list" aria-label="iResidency classes">
         {isLoading ? (
           <p className="admin-classes-status">Loading classes…</p>
         ) : classes.length === 0 ? (

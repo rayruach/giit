@@ -31,7 +31,7 @@ export default function MatchPage() {
           {"\r\n    "}
           <h2>{"Looking for a co-founder"}</h2>
           {"\r\n    "}
-          <p style={{ color: "var(--mute)", marginBottom: "28px", maxWidth: "52ch" }}>{"These Go Invent It members are actively looking for someone to build with."}</p>
+          <p style={{ color: "var(--mute)", marginBottom: "28px", maxWidth: "52ch" }}>{"These iResidency members are actively looking for someone to build with."}</p>
           {"\r\n    "}
           <div className="profile-grid">
             <MatchApplyDialog />

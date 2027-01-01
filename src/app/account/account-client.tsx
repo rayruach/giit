@@ -106,8 +106,8 @@ export function AccountClient() {
   return (
     <main className="account-page">
       <section className={`account-card${session ? " account-card-dashboard" : ""}`}>
-        <p className="account-eyebrow">GIIT account</p>
-        <h1>{session ? `Welcome, ${session.user.name}` : "Sign in to your GIIT account"}</h1>
+        <p className="account-eyebrow">iResidency account</p>
+        <h1>{session ? `Welcome, ${session.user.name}` : "Sign in to your iResidency account"}</h1>
         <p className="account-intro">
           {session
             ? "Your founder workspace brings your startup activity, learning and community access together."
@@ -166,12 +166,12 @@ export function AccountClient() {
                 <Link href="/classes">Browse classes →</Link>
               </article>
             </div>
-            <p className="dashboard-class-note">Class access is assigned by GIIT staff. Use your class code when entering a video room.</p>
+            <p className="dashboard-class-note">Class access is assigned by iResidency staff. Use your class code when entering a video room.</p>
             <Link className="btn ghost" href="/video">Go to video classes</Link>
           </div>
         ) : !status.accountsAvailable ? (
           <div className="account-notice" role="status">
-            Account services are not configured yet. GIIT needs its database and authentication settings before members can sign in.
+            Account services are not configured yet. iResidency needs its database and authentication settings before members can sign in.
           </div>
         ) : (
           <>

@@ -52,7 +52,7 @@ export default function SpacesPage() {
               {"\r\n        "}
               <h3>{"Online workspace"}</h3>
               {"\r\n        "}
-              <p>{"Access AI tools, video rooms and the full Go Invent It community from anywhere."}</p>
+              <p>{"Access AI tools, video rooms and the full iResidency community from anywhere."}</p>
               {"\r\n      "}
             </div>
             {"\r\n    "}
@@ -455,7 +455,7 @@ export default function SpacesPage() {
               {"\r\n        "}
               <h3>{"Community"}</h3>
               {"\r\n        "}
-              <p>{"Connect with other Go Invent It founders — ask questions, share wins, find collaborators."}</p>
+              <p>{"Connect with other iResidency founders — ask questions, share wins, find collaborators."}</p>
               {"\r\n        "}
               <Link className="btn" href="/community">{"Join the community"}</Link>
               {"\r\n      "}
@@ -585,7 +585,7 @@ export default function SpacesPage() {
                   <svg viewBox="0 0 24 24" style={{ width: "18px", height: "18px", stroke: "#1a9e5c", flexShrink: "0" }}>
                     <path d="M20 6L9 17l-5-5"></path>
                   </svg>
-                  {"Go Invent It community membership"}
+                  {"iResidency community membership"}
                 </div>
                 {"\r\n        "}
               </div>

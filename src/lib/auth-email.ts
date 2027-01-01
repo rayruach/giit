@@ -38,8 +38,8 @@ export async function sendAuthEmail({ to, subject, heading, url }: AuthEmail) {
       from,
       to: [to],
       subject,
-      html: `<p>${escapeHtml(heading)}</p><p><a href="${safeUrl}">Continue to GIIT</a></p>`,
-      text: `${heading}\n\nContinue to GIIT: ${url}`,
+      html: `<p>${escapeHtml(heading)}</p><p><a href="${safeUrl}">Continue to iResidency</a></p>`,
+      text: `${heading}\n\nContinue to iResidency: ${url}`,
     }),
   });
 

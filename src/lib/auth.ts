@@ -25,8 +25,8 @@ export const auth = betterAuth({
     sendResetPassword: async ({ user, url }) => {
       await sendAuthEmail({
         to: user.email,
-        subject: "Reset your GIIT password",
-        heading: "Use this link to reset your GIIT password.",
+        subject: "Reset your iResidency password",
+        heading: "Use this link to reset your iResidency password.",
         url,
       });
     },
@@ -38,8 +38,8 @@ export const auth = betterAuth({
     sendVerificationEmail: async ({ user, url }) => {
       await sendAuthEmail({
         to: user.email,
-        subject: "Verify your GIIT account",
-        heading: "Verify your email address to activate your GIIT account.",
+        subject: "Verify your iResidency account",
+        heading: "Verify your email address to activate your iResidency account.",
         url,
       });
     },

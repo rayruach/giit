@@ -15,9 +15,9 @@ export default function StartupsPage() {
         {"\r\n  "}
         <div className="page-hero">
           {"\r\n    "}
-          <h1>{"Companies built in the GIIT ecosystem"}</h1>
+          <h1>{"Companies built in the iResidency ecosystem"}</h1>
           {"\r\n    "}
-          <p>{"Explore startups founded, built or supported through Go Invent It across education, commerce, safety, community, rewards and artificial intelligence."}</p>
+          <p>{"Explore startups founded, built or supported through iResidency across education, commerce, safety, community, rewards and artificial intelligence."}</p>
           {"\r\n  "}
         </div>
         {"\r\n\r\n  "}

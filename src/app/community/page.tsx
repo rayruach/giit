@@ -17,7 +17,7 @@ export default function CommunityPage() {
           {"\r\n    "}
           <h1>{"Community"}</h1>
           {"\r\n    "}
-          <p>{"Discussions, spotlights and questions from Go Invent It founders and members."}</p>
+          <p>{"Discussions, spotlights and questions from iResidency founders and members."}</p>
           {"\r\n  "}
         </div>
         {"\r\n\r\n  "}
@@ -101,7 +101,7 @@ export default function CommunityPage() {
                 {"\r\n          "}
                 <div className="post-title">{"Demo Day is on 15 Feb — register now"}</div>
                 {"\r\n          "}
-                <p className="post-body">{"Go Invent It's first demo day of 2026 is coming up. Five startups will pitch to a panel of investors and community members. If you want to pitch, fill in the interest form by Friday. Spectators are also welcome — it's free."}</p>
+                <p className="post-body">{"iResidency's first demo day of 2026 is coming up. Five startups will pitch to a panel of investors and community members. If you want to pitch, fill in the interest form by Friday. Spectators are also welcome — it's free."}</p>
                 {"\r\n          "}
                 <div className="post-footer">
                   {"\r\n            "}

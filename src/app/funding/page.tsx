@@ -17,7 +17,7 @@ export default function FundingPage() {
           {"\r\n    "}
           <h1>{"Get funding to grow your company"}</h1>
           {"\r\n    "}
-          <p>{"GIIT connects early-stage founders with investors, runs quarterly demo days and helps you prepare a clear pitch."}</p>
+          <p>{"iResidency connects early-stage founders with investors, runs quarterly demo days and helps you prepare a clear pitch."}</p>
           {"\r\n    "}
           {"\r\n  "}
         </div>

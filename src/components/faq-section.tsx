@@ -6,7 +6,7 @@ import { useMemo, useState } from "react";
 const faqs = [
   {
     category: "General FAQs",
-    question: "Who is Go Invent It (GIIT) Lab for?",
+    question: "Who is iResidency for?",
     answer: "Early-stage founders, engineers, designers, marketers, startups and skilled people across and beyond. If you are building something, there is a place for you here.",
   },
   {
@@ -17,17 +17,17 @@ const faqs = [
   {
     category: "Documentation",
     question: "What can I sell on the marketplace?",
-    answer: "Software, web and mobile apps, templates, tools and hardware that you built. Listing is free for all GIIT members.",
+    answer: "Software, web and mobile apps, templates, tools and hardware that you built. Listing is free for all iResidency members.",
   },
   {
     category: "General FAQs",
     question: "How does co-founder matching work?",
-    answer: "You apply with a short description of what you are building and what skills you need. The GIIT team reviews applications and makes warm introductions to compatible profiles within five business days.",
+    answer: "You apply with a short description of what you are building and what skills you need. The iResidency team reviews applications and makes warm introductions to compatible profiles within five business days.",
   },
   {
     category: "Pricing & billing",
     question: "How do I access funding?",
-    answer: "GIIT runs quarterly demo days where selected founders pitch to a panel of investors. Apply through the Funding page. Applications are free and open to all members.",
+    answer: "iResidency runs quarterly demo days where selected founders pitch to a panel of investors. Apply through the Funding page. Applications are free and open to all members.",
   },
   {
     category: "Pricing & billing",
@@ -62,7 +62,7 @@ export function FaqSection() {
           <p className="faq-eyebrow">Questions, answered</p>
           <h2>Frequently Asked Questions</h2>
         </div>
-        <p>Quick answers about building, workspace, funding and getting involved with GIIT.</p>
+        <p>Quick answers about building, workspace, funding and getting involved with iResidency.</p>
       </div>
       <div className="faq-controls">
         <div className="faq-tabs" role="tablist" aria-label="FAQ categories">

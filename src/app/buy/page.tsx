@@ -18,7 +18,7 @@ export default function BuyPage() {
           {"\r\n    "}
           <h1>{"Marketplace"}</h1>
           {"\r\n    "}
-          <p>{"Buy products and services from startups built in the GIIT ecosystem."}</p>
+          <p>{"Buy products and services from startups built in the iResidency ecosystem."}</p>
           {"\r\n  "}
         </div>
         {"\r\n\r\n  "}
@@ -50,7 +50,7 @@ export default function BuyPage() {
                   {"\r\n            "}
                   <div style={{ fontWeight: "700", fontSize: "14px" }}>{"FinPulse"}</div>
                   {"\r\n            "}
-                  <div className="startup-name">{"Go Invent startup · 2024"}</div>
+                  <div className="startup-name">{"iResidency startup · 2024"}</div>
                   {"\r\n          "}
                 </div>
                 {"\r\n        "}
@@ -86,7 +86,7 @@ export default function BuyPage() {
                   {"\r\n            "}
                   <div style={{ fontWeight: "700", fontSize: "14px" }}>{"LaunchStack"}</div>
                   {"\r\n            "}
-                  <div className="startup-name">{"Go Invent startup · 2025"}</div>
+                  <div className="startup-name">{"iResidency startup · 2025"}</div>
                   {"\r\n          "}
                 </div>
                 {"\r\n        "}
@@ -122,7 +122,7 @@ export default function BuyPage() {
                   {"\r\n            "}
                   <div style={{ fontWeight: "700", fontSize: "14px" }}>{"Axiom Tools"}</div>
                   {"\r\n            "}
-                  <div className="startup-name">{"Go Invent startup · 2025"}</div>
+                  <div className="startup-name">{"iResidency startup · 2025"}</div>
                   {"\r\n          "}
                 </div>
                 {"\r\n        "}
@@ -158,7 +158,7 @@ export default function BuyPage() {
                   {"\r\n            "}
                   <div style={{ fontWeight: "700", fontSize: "14px" }}>{"DataVault"}</div>
                   {"\r\n            "}
-                  <div className="startup-name">{"Go Invent startup · 2024"}</div>
+                  <div className="startup-name">{"iResidency startup · 2024"}</div>
                   {"\r\n          "}
                 </div>
                 {"\r\n        "}
@@ -194,7 +194,7 @@ export default function BuyPage() {
                   {"\r\n            "}
                   <div style={{ fontWeight: "700", fontSize: "14px" }}>{"VoltaTech"}</div>
                   {"\r\n            "}
-                  <div className="startup-name">{"Go Invent startup · 2025"}</div>
+                  <div className="startup-name">{"iResidency startup · 2025"}</div>
                   {"\r\n          "}
                 </div>
                 {"\r\n        "}
@@ -230,7 +230,7 @@ export default function BuyPage() {
                   {"\r\n            "}
                   <div style={{ fontWeight: "700", fontSize: "14px" }}>{"NoteBase"}</div>
                   {"\r\n            "}
-                  <div className="startup-name">{"Go Invent startup · 2025"}</div>
+                  <div className="startup-name">{"iResidency startup · 2025"}</div>
                   {"\r\n          "}
                 </div>
                 {"\r\n        "}
@@ -260,7 +260,7 @@ export default function BuyPage() {
           {"\r\n    "}
           <h2>{"Built something? Sell it here."}</h2>
           {"\r\n    "}
-          <p style={{ color: "var(--mute)", marginBottom: "20px", maxWidth: "48ch" }}>{"Go Invent It founders can list their products in this marketplace for free."}</p>
+          <p style={{ color: "var(--mute)", marginBottom: "20px", maxWidth: "48ch" }}>{"iResidency founders can list their products in this marketplace for free."}</p>
           {"\r\n    "}
           <Link className="btn" href="/sell">{"List your product"}</Link>
           {"\r\n  "}

@@ -241,9 +241,9 @@ export function VideoClient() {
     <main className="video-page">
       <section className="video-page-heading">
         <div>
-          <p className="video-eyebrow">GIIT Learning</p>
+          <p className="video-eyebrow">iResidency Learning</p>
           <h1>Class video rooms</h1>
-          <p>Join your assigned class securely with your GIIT account and class code.</p>
+          <p>Join your assigned class securely with your iResidency account and class code.</p>
         </div>
         {session?.user.role === "admin" && (
           <Link className="btn ghost" href="/admin/classes">Manage classes</Link>
@@ -258,7 +258,7 @@ export function VideoClient() {
             <div className="video-gate">
               <div className="video-step-number">01</div>
               <h2>Sign in to continue</h2>
-              <p>Video rooms are only available to verified GIIT account holders who have been assigned to a class.</p>
+              <p>Video rooms are only available to verified iResidency account holders who have been assigned to a class.</p>
               <Link className="btn" href="/account">Sign in or create an account</Link>
             </div>
           ) : (
@@ -282,7 +282,7 @@ export function VideoClient() {
               </label>
               {classes.length === 0 && !classesLoading && (
                 <div className="video-notice">
-                  No active classes are assigned to this account yet. Ask GIIT staff to enroll you.
+                  No active classes are assigned to this account yet. Ask iResidency staff to enroll you.
                 </div>
               )}
               <label>
@@ -309,11 +309,11 @@ export function VideoClient() {
         <aside className="video-join-info">
           <h2>How access works</h2>
           <ol>
-            <li><span>1</span><div><strong>Verify your GIIT account</strong><p>Sign in with the email you registered.</p></div></li>
-            <li><span>2</span><div><strong>Get assigned to a class</strong><p>GIIT staff must add your account to the class.</p></div></li>
+            <li><span>1</span><div><strong>Verify your iResidency account</strong><p>Sign in with the email you registered.</p></div></li>
+            <li><span>2</span><div><strong>Get assigned to a class</strong><p>iResidency staff must add your account to the class.</p></div></li>
             <li><span>3</span><div><strong>Enter the class code</strong><p>Your account and class code are checked before you join the room.</p></div></li>
           </ol>
-          <p className="video-help">Need access? <Link href="/contact">Contact GIIT</Link>.</p>
+          <p className="video-help">Need access? <Link href="/contact">Contact iResidency</Link>.</p>
         </aside>
       </section>
     </main>

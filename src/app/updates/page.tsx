@@ -39,17 +39,17 @@ export default function UpdatesPage() {
               </div>
               {"\r\n        "}
               <div className="update-title" style={{ fontSize: "26px", marginTop: "10px" }}>
-                <a href="#">{"Go Invent launches multi-page platform with AI Assistant and Video Rooms"}</a>
+                <a href="#">{"iResidency launches multi-page platform with AI Assistant and Video Rooms"}</a>
               </div>
               {"\r\n        "}
-              <p className="update-body">{"The platform now ships with a full AI chat assistant, built-in video conferencing, a talent queue with profiles, and a live marketplace. This is version 1.0 of Go Invent It It Technologies."}</p>
+              <p className="update-body">{"The platform now ships with a full AI chat assistant, built-in video conferencing, a talent queue with profiles, and a live marketplace. This is version 1.0 of iResidency It Technologies."}</p>
               {"\r\n        "}
               <div className="update-author" style={{ marginTop: "16px" }}>
                 {"\r\n          "}
                 <div className="update-av">{"GI"}</div>
                 {"\r\n          "}
                 <div>
-                  <div className="update-author-name" style={{ color: "#fff" }}>{"Go Invent Team"}</div>
+                  <div className="update-author-name" style={{ color: "#fff" }}>{"iResidency Team"}</div>
                   <div className="update-author-role" style={{ color: "#ffffffaa" }}>{"Platform"}</div>
                 </div>
                 {"\r\n        "}
@@ -73,7 +73,7 @@ export default function UpdatesPage() {
                   <a href="#">{"How DataVault went from idea to 500 paying customers in 6 months"}</a>
                 </div>
                 {"\r\n          "}
-                <p className="update-body">{"Nadia Patel joined Go Invent with a spreadsheet and an idea. Six months later, DataVault has 500 paying customers and a team of four. She shares what actually worked — and what didn't."}</p>
+                <p className="update-body">{"Nadia Patel joined iResidency with a spreadsheet and an idea. Six months later, DataVault has 500 paying customers and a team of four. She shares what actually worked — and what didn't."}</p>
                 {"\r\n          "}
                 <div className="update-author">
                   {"\r\n            "}
@@ -102,7 +102,7 @@ export default function UpdatesPage() {
                   <a href="#">{"Demo Day returns on 15 February — here's how to apply"}</a>
                 </div>
                 {"\r\n          "}
-                <p className="update-body">{"Go Invent It's first demo day of 2026 opens applications this week. Five startups will pitch live to investors. Applications close Friday 7 February. Spots are limited."}</p>
+                <p className="update-body">{"iResidency's first demo day of 2026 opens applications this week. Five startups will pitch live to investors. Applications close Friday 7 February. Spots are limited."}</p>
                 {"\r\n          "}
                 <div className="update-author">
                   {"\r\n            "}
@@ -128,7 +128,7 @@ export default function UpdatesPage() {
                 </div>
                 {"\r\n          "}
                 <div className="update-title">
-                  <a href="#">{"Go Invent adds 12 new members in December"}</a>
+                  <a href="#">{"iResidency adds 12 new members in December"}</a>
                 </div>
                 {"\r\n          "}
                 <p className="update-body">{"December was our biggest month for new sign-ups. Engineers, designers, marketers and operators all joined the hub. The talent queue now has 24 active profiles."}</p>
@@ -138,7 +138,7 @@ export default function UpdatesPage() {
                   <div className="update-av">{"GI"}</div>
                   {"\r\n            "}
                   <div>
-                    <div className="update-author-name">{"Go Invent Team"}</div>
+                    <div className="update-author-name">{"iResidency Team"}</div>
                     <div className="update-author-role">{"Platform"}</div>
                   </div>
                   {"\r\n          "}
@@ -160,14 +160,14 @@ export default function UpdatesPage() {
                   <a href="#">{"Marketplace is live — founders can now list and sell products"}</a>
                 </div>
                 {"\r\n          "}
-                <p className="update-body">{"The Go Invent It marketplace is open. Founders can list software, templates, tools and hardware. Buyers can browse by category. Listing is free for all hub members."}</p>
+                <p className="update-body">{"The iResidency marketplace is open. Founders can list software, templates, tools and hardware. Buyers can browse by category. Listing is free for all hub members."}</p>
                 {"\r\n          "}
                 <div className="update-author">
                   {"\r\n            "}
                   <div className="update-av">{"GI"}</div>
                   {"\r\n            "}
                   <div>
-                    <div className="update-author-name">{"Go Invent Team"}</div>
+                    <div className="update-author-name">{"iResidency Team"}</div>
                     <div className="update-author-role">{"Platform"}</div>
                   </div>
                   {"\r\n          "}

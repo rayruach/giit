@@ -5,7 +5,7 @@ import { useEffect, useRef } from "react";
 const storageKey = "giit-updates-author-filter";
 const authors = [
   { value: "all", label: "All authors" },
-  { value: "giit", label: "Go Invent Team" },
+  { value: "giit", label: "iResidency Team" },
   { value: "nadia", label: "Nadia Patel" },
   { value: "james", label: "James Osei" },
 ];

@@ -31,7 +31,7 @@ const learnLinks: MenuLink[] = [
 
 const marketplaceLinks: MenuLink[] = [
   { href: "/buy", label: "Browse marketplace", description: "Discover software, digital products and hardware" },
-  { href: "/sell", label: "Sell a product", description: "Reach buyers across the GIIT ecosystem" },
+  { href: "/sell", label: "Sell a product", description: "Reach buyers across the iResidency ecosystem" },
 ];
 
 const talentLinks: MenuLink[] = [
@@ -204,8 +204,8 @@ function SiteFooter() {
     <footer className="w">
       <div className="footer-grid">
         <div className="footer-brand">
-          <Link className="logo" href="/"><Image src="/logo.png" width={90} height={32} alt="Go Invent It (GIIT) Lab" /></Link>
-          <p>Go Invent It (GIIT) Lab gives early-stage founders a desk, a co-founder, funding, and a marketplace. All in one place.</p>
+          <Link className="logo" href="/"><Image src="/logo-main.png" width={90} height={32} alt="iResidency" /></Link>
+          <p>iResidency is a technology incubation center offering online and offline technology residency programs. Hubs and workspaces provide physical support for learning, collaboration and incubation.</p>
         </div>
         {groups.map((group) => (
           <div key={group.title}>
@@ -214,7 +214,7 @@ function SiteFooter() {
           </div>
         ))}
       </div>
-      <div className="footer-bottom">© 2026 Go Invent It (GIIT) Lab</div>
+      <div className="footer-bottom">© 2026 iResidency</div>
     </footer>
   );
 }
@@ -242,7 +242,7 @@ function SupportChat() {
     fromUser: boolean;
     sources?: { title: string; path: string }[];
   }[]>([
-    { text: "Hi! Ask me about GIIT's programs, services, locations, or contact details.", fromUser: false },
+    { text: "Hi! Ask me about iResidency's programs, services, locations, or contact details.", fromUser: false },
   ]);
   const messagesContainerRef = useRef<HTMLDivElement>(null);
   const [showTop, setShowTop] = useState(false);
@@ -273,7 +273,7 @@ function SupportChat() {
     setMessages((current) => [
       ...current,
       { text, fromUser: true },
-      { text: "Searching GIIT information…", fromUser: false },
+      { text: "Searching iResidency information…", fromUser: false },
     ]);
     setValue("");
     setIsSending(true);
@@ -337,7 +337,7 @@ function SupportChat() {
       <div className={`chat-panel${open ? " open" : ""}`}>
         <div className="chat-panel-head">
           <div className="chat-panel-av"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" /></svg></div>
-          <div className="chat-panel-info"><strong>GIIT Support</strong><span>Ask about information on this site</span></div>
+          <div className="chat-panel-info"><strong>iResidency Support</strong><span>Ask about information on this site</span></div>
         </div>
         <div className="chat-messages" ref={messagesContainerRef}>
           {messages.map((message, index) => (
@@ -352,7 +352,7 @@ function SupportChat() {
           ))}
         </div>
         <form className="chat-panel-input" onSubmit={sendMessage}>
-          <input value={value} onChange={(event) => setValue(event.target.value)} placeholder="Ask about GIIT…" aria-label="Message" disabled={isSending} />
+          <input value={value} onChange={(event) => setValue(event.target.value)} placeholder="Ask about iResidency…" aria-label="Message" disabled={isSending} />
           <button type="submit" aria-label="Send message" disabled={isSending || !value.trim()}><svg viewBox="0 0 24 24"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7z" /></svg></button>
         </form>
       </div>
@@ -405,7 +405,7 @@ export function SiteShell({ children }: { children: ReactNode }) {
     <>
       <header>
         <div className="header-bar">
-          <Link className="logo" href="/"><Image src="/logo.png" alt="Go Invent It (GIIT) Lab" width={112} height={40} /></Link>
+          <Link className="logo" href="/"><Image src="/logo-main.png" alt="iResidency" width={112} height={40} /></Link>
           <nav ref={nav} className={mobileOpen ? "open" : ""} aria-label="Main navigation">
             <Dropdown label="Build" links={buildLinks} open={openDropdown === "Build"} onToggle={() => setOpenDropdown((value) => value === "Build" ? null : "Build")} onNavigate={closeNav} />
             <Dropdown label="Learn" links={learnLinks} open={openDropdown === "Learn"} onToggle={() => setOpenDropdown((value) => value === "Learn" ? null : "Learn")} onNavigate={closeNav} />

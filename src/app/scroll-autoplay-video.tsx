@@ -25,7 +25,7 @@ export function ScrollAutoplayVideo() {
           video.muted = true;
           video.play().catch((error: unknown) => {
             if (error instanceof DOMException && error.name === "AbortError") return;
-            console.error("Could not autoplay the GIIT video.", error);
+            console.error("Could not autoplay the iResidency video.", error);
           });
         } else {
           video.pause();
@@ -50,7 +50,7 @@ export function ScrollAutoplayVideo() {
       if (dialog && !dialog.open) dialog.showModal();
       expandedVideo?.play().catch((error: unknown) => {
         if (error instanceof DOMException && error.name === "AbortError") return;
-        console.error("Could not play the expanded GIIT video.", error);
+        console.error("Could not play the expanded iResidency video.", error);
       });
       return;
     }
@@ -64,7 +64,7 @@ export function ScrollAutoplayVideo() {
       if (inlineVideo && bounds && bounds.bottom > 0 && bounds.top < window.innerHeight) {
         inlineVideo.play().catch((error: unknown) => {
           if (error instanceof DOMException && error.name === "AbortError") return;
-          console.error("Could not resume the GIIT video.", error);
+          console.error("Could not resume the iResidency video.", error);
         });
       }
     }
@@ -108,7 +108,7 @@ export function ScrollAutoplayVideo() {
       <dialog
         ref={dialogRef}
         className="giit-video-dialog"
-        aria-label="Expanded GIIT video"
+        aria-label="Expanded iResidency video"
         onClose={closeExpandedVideo}
       >
         <div className="giit-video-dialog-content">

@@ -85,7 +85,7 @@ export async function POST(request: Request) {
 
     if (!membership) {
       return NextResponse.json(
-        { error: "You are not enrolled in this class. Ask GIIT staff to assign you first." },
+        { error: "You are not enrolled in this class. Ask iResidency staff to assign you first." },
         { status: 403 },
       );
     }
@@ -107,7 +107,7 @@ export async function POST(request: Request) {
     const privateKeyPem = process.env.JAAS_PRIVATE_KEY?.replace(/\\n/g, "\n");
     if (!appId || !apiKeyId || !privateKeyPem) {
       return NextResponse.json(
-        { error: "Video rooms are not configured yet. Contact GIIT staff." },
+        { error: "Video rooms are not configured yet. Contact iResidency staff." },
         { status: 503 },
       );
     }

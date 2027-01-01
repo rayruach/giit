@@ -66,7 +66,7 @@ export default function ContactPage() {
               <div>
                 {"\r\n          "}
                 <strong style={{ color: "var(--ink)", display: "block", marginBottom: "4px" }}>{"Email"}</strong>
-                {"\r\n          admin@giit.ng\r\n        "}
+                {"\r\n                          admin@iresidency.ng\r\n        "}
               </div>
               {"\r\n        "}
               <div>

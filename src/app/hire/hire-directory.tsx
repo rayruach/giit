@@ -154,7 +154,7 @@ export function HireDirectory() {
   return (
     <main className="w hire-page">
       <section className="page-hero hire-hero">
-        <h1>Hire talent from the GIIT Lab ecosystem</h1>
+        <h1>Hire talent from the iResidency ecosystem</h1>
         <p>Search profiles by category or skill.</p>
       </section>
 
@@ -251,10 +251,10 @@ export function HireDirectory() {
               <p className="hire-eyebrow">Frontend preview</p>
               <h2 id="hire-application-title">Profile application preview</h2>
               <p>
-                Your details were not sent or saved. In the live site, this step will submit your application to the GIIT team.
+                Your details were not sent or saved. In the live site, this step will submit your application to the iResidency team.
               </p>
               <div className="hire-payment-next">
-                <strong>Next step: GIIT profile listing — ₦1,000 per week</strong>
+                <strong>Next step: iResidency profile listing — ₦1,000 per week</strong>
                 <p>Payment is due after the application form. Checkout is not connected yet, so no charge has been made.</p>
                 <button className="btn" type="button" onClick={() => setCheckoutRequested(true)}>
                   Continue to payment
@@ -290,7 +290,7 @@ export function HireDirectory() {
               <p className="hire-profile-category">For professionals</p>
               <h3>Add your profile</h3>
               <p className="hire-profile-summary">
-                Apply to be considered for opportunities across the GIIT Lab ecosystem.
+                Apply to be considered for opportunities across the iResidency ecosystem.
               </p>
               <p className="hire-add-profile-price">₦1,000 per week after your application</p>
               <button className="btn hire-add-profile-button" type="button" onClick={openApplication}>
@@ -324,9 +324,9 @@ export function HireDirectory() {
               </div>
               <a
                 className="hire-profile-contact"
-                href={`mailto:admin@giit.ng?subject=${encodeURIComponent(`Hiring inquiry: ${profile.role}`)}`}
+                href={`mailto:admin@iresidency.ng?subject=${encodeURIComponent(`Hiring inquiry: ${profile.role}`)}`}
               >
-                Email GIIT about this service
+                Email iResidency about this service
               </a>
             </article>
           ))}

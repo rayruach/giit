@@ -6,20 +6,20 @@ import "./legacy.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: "Go Invent It (GIIT) Lab",
+  title: "iResidency",
   description:
-    "GIIT Lab is a connected entrepreneurship platform helping founders validate ideas, build products, assemble teams, access markets and grow companies.",
+    "iResidency is a technology incubation center offering online and offline technology residency programs, supported by hubs, workspaces, mentorship, networking and funding opportunities.",
   openGraph: {
-    siteName: "Go Invent It (GIIT) Lab",
+    siteName: "iResidency",
     locale: "en_NG",
     type: "website",
   },
   icons: {
     icon: [
-      { url: "/logo.png", type: "image/png" },
+      { url: "/logo-main.png", type: "image/png" },
     ],
-    shortcut: "/logo.png",
-    apple: "/logo.png",
+    shortcut: "/logo-main.png",
+    apple: "/logo-main.png",
   },
 };
 

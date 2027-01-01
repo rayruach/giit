@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { AdminClassesClient } from "./admin-classes-client";
 
 export const metadata: Metadata = {
-  title: "GIIT Class Administration",
+  title: "iResidency Class Administration",
   robots: { index: false, follow: false },
 };
 

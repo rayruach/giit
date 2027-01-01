@@ -17,7 +17,7 @@ export default function SellPage() {
           {"\r\n    "}
           <h1>{"List your product"}</h1>
           {"\r\n    "}
-          <p>{"Add your software, tool or hardware to the Go Invent It marketplace. Listing is free for hub founders."}</p>
+          <p>{"Add your software, tool or hardware to the iResidency marketplace. Listing is free for hub founders."}</p>
           {"\r\n  "}
         </div>
         {"\r\n\r\n  "}
@@ -249,15 +249,15 @@ export default function SellPage() {
             {"\r\n      "}
             <ul>
               {"\r\n        "}
-              <li>{"Your listing is reviewed by the Go Invent team within 2 business days."}</li>
+              <li>{"Your listing is reviewed by the iResidency team within 2 business days."}</li>
               {"\r\n        "}
               <li>{"We may reach out to verify your product or request additional images."}</li>
               {"\r\n        "}
               <li>{"Once approved, your product goes live in the marketplace."}</li>
               {"\r\n        "}
-              <li>{"Buyers contact you directly — Go Invent does not handle payments in this preview."}</li>
+              <li>{"Buyers contact you directly — iResidency does not handle payments in this preview."}</li>
               {"\r\n        "}
-              <li>{"Listing is free for all Go Invent hub founders."}</li>
+              <li>{"Listing is free for all iResidency hub founders."}</li>
               {"\r\n      "}
             </ul>
             {"\r\n    "}

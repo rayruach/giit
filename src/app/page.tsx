@@ -39,13 +39,13 @@ export default function HomePage() {
                 <span>{"Build the journey with us."}</span>
               </h1>
               {"\r\n        "}
-              <p>{"Go Invent It (GIIT) Lab gives early-stage founders a workspace, a co-founder, funding opportunities and a marketplace. Everything is in one place."}</p>
+              <p>{"iResidency gives early-stage founders a workspace, a co-founder, funding opportunities and a marketplace. Everything is in one place."}</p>
               {"\r\n        "}
               <div className="row">
                 {"\r\n          "}
                 <Link className="btn" href="/build">{"Start building"}</Link>
                 {"\r\n          "}
-                <Link className="btn ghost" href="/community">{"Join the community"}</Link>
+                <Link className="btn ghost" href="/campus">{"Explore campus"}</Link>
                 {"\r\n        "}
               </div>
               {"\r\n      "}
@@ -61,7 +61,7 @@ export default function HomePage() {
               </div>
               <div className="stat-item">
                 <strong>{"03"}</strong>
-                <span>{"Launch through the GIIT marketplace"}</span>
+                <span>{"Launch through the iResidency marketplace"}</span>
               </div>
               <div className="stat-item">
                 <strong>{"04"}</strong>
@@ -125,7 +125,7 @@ export default function HomePage() {
               {"\r\n      "}
               <h3>{"Buy"}</h3>
               {"\r\n      "}
-              <p>{"Discover ready-made apps, templates and technology built by the GIIT community."}</p>
+              <p>{"Discover ready-made apps, templates and technology built by the iResidency community."}</p>
               {"\r\n      "}
               <Link className="btn" href="/buy">{"Find a product"}</Link>
               {"\r\n    "}
@@ -159,11 +159,11 @@ export default function HomePage() {
               {"\r\n      "}
               <div>
                 {"\r\n        "}
-                <h2>{"Companies built in the GIIT ecosystem"}</h2>
+                <h2>{"Companies built in the iResidency ecosystem"}</h2>
                 {"\r\n      "}
               </div>
               {"\r\n      "}
-              <p>{"Explore startups founded, built or supported through Go Invent It across education, commerce, safety, community, rewards and artificial intelligence."}</p>
+              <p>{"Explore startups founded, built or supported through iResidency across education, commerce, safety, community, rewards and artificial intelligence."}</p>
               {"\r\n    "}
             </div>
             {"\r\n    "}
@@ -232,12 +232,12 @@ export default function HomePage() {
             </div>
             {"\r\n  "}
           </section>
-          <section className="more" aria-label="GIIT video">
+          <section className="more" aria-label="iResidency video">
             <figure className="giit-video-frame">
               <ScrollAutoplayVideo />
               <div className="giit-video-copy">
                 <h2>{"Bring your idea to life"}</h2>
-                <p>{"GIIT brings founders the people, workspace and practical support to shape an idea into a company."}</p>
+                <p>{"iResidency brings founders the people, workspace and practical support to shape an idea into a company."}</p>
               </div>
             </figure>
           </section>
@@ -257,7 +257,7 @@ export default function HomePage() {
             <div className="partners-grid">
               {partners.map((partner) => (
                 <div className="partner-logo" key={partner}>
-                  <span className="partner-symbol" aria-hidden="true">GIIT</span>
+                  <span className="partner-symbol" aria-hidden="true">iResidency</span>
                   <span className="partner-name">{partner}</span>
                 </div>
               ))}
@@ -271,9 +271,9 @@ export default function HomePage() {
             <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: "32px", flexWrap: "wrap", gap: "16px" }}>
               {"\r\n      "}
               <div className="blog-section-heading">
-                <h2 style={{ marginBottom: "0" }}>{"From the GIIT blog"}</h2>
+                <h2 style={{ marginBottom: "0" }}>{"From the iResidency blog"}</h2>
                 <p className="section-summary">
-                  {"Founder stories, platform news and practical ideas from across the GIIT ecosystem."}
+                  {"Founder stories, platform news and practical ideas from across the iResidency ecosystem."}
                 </p>
               </div>
               {"\r\n      "}
@@ -284,7 +284,7 @@ export default function HomePage() {
             <div className="blog-grid">
               {"\r\n\r\n      "}
               <div className="blog-card">
-                <div className="blog-image" role="img" aria-label="GIIT founder workspace">
+                <div className="blog-image" role="img" aria-label="iResidency founder workspace">
                   <Image src="/hero-founders.jpg" alt="" fill sizes="(max-width: 820px) 100vw, 33vw" />
                 </div>
                 {"\r\n        "}
@@ -306,7 +306,7 @@ export default function HomePage() {
                 {"\r\n        "}
                 <div className="blog-title">{"How DataVault went from idea to 500 paying customers in 6 months"}</div>
                 {"\r\n        "}
-                <p className="blog-excerpt">{"Nadia joined GIIT with a spreadsheet and an idea. Six months later she had 500 paying customers and a team of four. Here's what actually worked."}</p>
+                <p className="blog-excerpt">{"Nadia joined iResidency with a spreadsheet and an idea. Six months later she had 500 paying customers and a team of four. Here's what actually worked."}</p>
                 {"\r\n        "}
                 <Link className="btn-link" href="/updates">
                   {"Read more "}
@@ -323,7 +323,7 @@ export default function HomePage() {
               </div>
               {"\r\n\r\n      "}
               <div className="blog-card">
-                <div className="blog-image" role="img" aria-label="GIIT platform workspace">
+                <div className="blog-image" role="img" aria-label="iResidency platform workspace">
                   <Image src="/hero-founders.jpg" alt="" fill sizes="(max-width: 820px) 100vw, 33vw" />
                 </div>
                 {"\r\n        "}
@@ -333,7 +333,7 @@ export default function HomePage() {
                   {"\r\n          "}
                   <div className="blog-meta">
                     {"\r\n            "}
-                    <span className="blog-author">{"GIIT Team"}</span>
+                    <span className="blog-author">{"iResidency Team"}</span>
                     {"\r\n            "}
                     <span className="blog-date">{"January 2026"}</span>
                     {"\r\n          "}
@@ -343,7 +343,7 @@ export default function HomePage() {
                 {"\r\n        "}
                 <span className="blog-tag">{"Platform News"}</span>
                 {"\r\n        "}
-                <div className="blog-title">{"GIIT launches with AI Assistant, Video Rooms and a live marketplace"}</div>
+                <div className="blog-title">{"iResidency launches with AI Assistant, Video Rooms and a live marketplace"}</div>
                 {"\r\n        "}
                 <p className="blog-excerpt">{"The platform now ships with built-in AI chat, video conferencing, a talent queue and a marketplace. Version 1.0 is here."}</p>
                 {"\r\n        "}
@@ -362,7 +362,7 @@ export default function HomePage() {
               </div>
               {"\r\n\r\n      "}
               <div className="blog-card">
-                <div className="blog-image" role="img" aria-label="GIIT community and demo day">
+                <div className="blog-image" role="img" aria-label="iResidency community and demo day">
                   <Image src="/hero-founders.jpg" alt="" fill sizes="(max-width: 820px) 100vw, 33vw" />
                 </div>
                 {"\r\n        "}
@@ -400,20 +400,20 @@ export default function HomePage() {
                 {"\r\n      "}
               </div>
               <div className="blog-card">
-                <div className="blog-image" role="img" aria-label="GIIT community members">
+                <div className="blog-image" role="img" aria-label="iResidency community members">
                   <Image src="/hero-founders.jpg" alt="" fill sizes="(max-width: 820px) 100vw, 33vw" />
                 </div>
                 <div className="blog-card-top">
                   <div className="blog-avatar">{"GI"}</div>
                   <div className="blog-meta">
-                    <span className="blog-author">{"GIIT Team"}</span>
+                    <span className="blog-author">{"iResidency Team"}</span>
                     <span className="blog-date">{"3 January 2026"}</span>
                   </div>
                 </div>
                 <span className="blog-tag">{"Community"}</span>
-                <div className="blog-title">{"Go Invent welcomes 12 new members to the ecosystem"}</div>
+                <div className="blog-title">{"iResidency welcomes 12 new members to the ecosystem"}</div>
                 <p className="blog-excerpt">
-                  {"Engineers, designers, marketers and operators are joining the GIIT community to build, collaborate and grow."}
+                  {"Engineers, designers, marketers and operators are joining the iResidency community to build, collaborate and grow."}
                 </p>
                 <Link className="btn-link" href="/updates">
                   {"Read more "}
@@ -428,18 +428,18 @@ export default function HomePage() {
                 </div>
               </div>
               <div className="blog-card">
-                <div className="blog-image" role="img" aria-label="GIIT marketplace">
+                <div className="blog-image" role="img" aria-label="iResidency marketplace">
                   <Image src="/hero-founders.jpg" alt="" fill sizes="(max-width: 820px) 100vw, 33vw" />
                 </div>
                 <div className="blog-card-top">
                   <div className="blog-avatar">{"GI"}</div>
                   <div className="blog-meta">
-                    <span className="blog-author">{"GIIT Team"}</span>
+                    <span className="blog-author">{"iResidency Team"}</span>
                     <span className="blog-date">{"20 December 2025"}</span>
                   </div>
                 </div>
                 <span className="blog-tag">{"Marketplace"}</span>
-                <div className="blog-title">{"The GIIT marketplace is open for founders and buyers"}</div>
+                <div className="blog-title">{"The iResidency marketplace is open for founders and buyers"}</div>
                 <p className="blog-excerpt">
                   {"Founders can list software, templates, tools and hardware, while buyers browse products built by the ecosystem."}
                 </p>
@@ -456,13 +456,13 @@ export default function HomePage() {
                 </div>
               </div>
               <div className="blog-card">
-                <div className="blog-image" role="img" aria-label="GIIT founder guide">
+                <div className="blog-image" role="img" aria-label="iResidency founder guide">
                   <Image src="/hero-founders.jpg" alt="" fill sizes="(max-width: 820px) 100vw, 33vw" />
                 </div>
                 <div className="blog-card-top">
                   <div className="blog-avatar">{"GI"}</div>
                   <div className="blog-meta">
-                    <span className="blog-author">{"GIIT Team"}</span>
+                    <span className="blog-author">{"iResidency Team"}</span>
                     <span className="blog-date">{"January 2026"}</span>
                   </div>
                 </div>

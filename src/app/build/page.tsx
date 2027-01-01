@@ -20,8 +20,8 @@ export default function BuildPage() {
           {"\r\n    "}
           <div className="onboard-brand">
             {"\r\n      "}
-            <Image src="/logo.png" width={90} height={32} alt="" />
-            {"\r\n      Go Invent\r\n    "}
+            <Image src="/logo-main.png" width={90} height={32} alt="" />
+            {"\r\n      iResidency\r\n    "}
           </div>
           {"\r\n    "}
           <div className="onboard-left-body">
@@ -97,7 +97,7 @@ export default function BuildPage() {
             {"\r\n    "}
           </div>
           {"\r\n    "}
-          <div className="onboard-left-foot">{"© 2026 Go Invent It (GIIT) Lab"}</div>
+          <div className="onboard-left-foot">{"© 2026 iResidency"}</div>
           {"\r\n  "}
         </div>
         {"\r\n\r\n  "}
@@ -146,7 +146,7 @@ export default function BuildPage() {
           {"\r\n    "}
           <div className="step active" id="step-0">
             {"\r\n      "}
-            <div className="step-title">{"How do you want to join Go Invent It?"}</div>
+            <div className="step-title">{"How do you want to join iResidency?"}</div>
             {"\r\n      "}
             <p className="step-sub">{"Choose how you'll primarily work to continue. You can always change this later."}</p>
             {"\r\n      "}
@@ -327,7 +327,7 @@ export default function BuildPage() {
           {"\r\n    "}
           <div className="step" id="step-1">
             {"\r\n      "}
-            <div className="step-title" tabIndex={-1}>{"What brings you to Go Invent It?"}</div>
+            <div className="step-title" tabIndex={-1}>{"What brings you to iResidency?"}</div>
             {"\r\n      "}
             <p className="step-sub">{"Pick the option that fits best — you can do more than one later."}</p>
             {"\r\n      "}
@@ -400,7 +400,7 @@ export default function BuildPage() {
             {"\r\n      "}
             <div className="step-title">{"Tell us about yourself"}</div>
             {"\r\n      "}
-            <p className="step-sub">{"We'll use this to personalise your Go Invent experience."}</p>
+            <p className="step-sub">{"We'll use this to personalise your iResidency experience."}</p>
             {"\r\n      "}
             <div className="field-row">
               {"\r\n        "}
@@ -611,7 +611,7 @@ export default function BuildPage() {
               {"\r\n        "}
               <button className="btn-back" id="back-4">{"Back"}</button>
               {"\r\n        "}
-              <button className="btn" id="submit-btn">{"Join Go Invent It"}</button>
+              <button className="btn" id="submit-btn">{"Join iResidency"}</button>
               {"\r\n      "}
             </div>
             {"\r\n    "}
@@ -630,7 +630,7 @@ export default function BuildPage() {
             {"\r\n      "}
             <h2>{"You're in."}</h2>
             {"\r\n      "}
-            <p>{"Welcome to Go Invent It. We will contact you with the next steps."}</p>
+            <p>{"Welcome to iResidency. We will contact you with the next steps."}</p>
             {"\r\n      "}
             <div style={{ display: "flex", gap: "12px", flexWrap: "wrap", justifyContent: "center", marginTop: "8px" }}>
               {"\r\n        "}

@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import { AccountClient } from "./account-client";
 
 export const metadata: Metadata = {
-  title: "GIIT Account | Sign In",
-  description: "Sign in to your Go Invent It account to access your assigned GIIT classes.",
+  title: "iResidency Account | Sign In",
+  description: "Sign in to your iResidency account to access your assigned iResidency classes.",
   robots: { index: false, follow: false },
 };
 

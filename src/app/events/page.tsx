@@ -32,7 +32,7 @@ export default function EventsPage() {
           {"\r\n    "}
           <label>
             {"Event name"}
-            <input required={true} placeholder="e.g. GIIT Demo Day — February 2026" />
+            <input required={true} placeholder="e.g. iResidency Demo Day — February 2026" />
           </label>
           {"\r\n    "}
           <label>
@@ -71,7 +71,7 @@ export default function EventsPage() {
           {"\r\n    "}
           <label>
             {"Location"}
-            <input placeholder="e.g. GIIT Hub, Nnewi or Online" />
+            <input placeholder="e.g. iResidency Hub, Nnewi or Online" />
           </label>
           {"\r\n    "}
           <label>
@@ -102,7 +102,7 @@ export default function EventsPage() {
         <div className="login-header">
           {"\r\n    "}
           <div className="login-brand">
-            <Image src="/logo.png" alt="Go Invent It (GIIT) Lab" width={72} height={26} />
+            <Image src="/logo-main.png" alt="iResidency" width={72} height={26} />
           </div>
           {"\r\n    "}
           <form method="dialog" style={{ margin: "0" }}>
@@ -119,7 +119,7 @@ export default function EventsPage() {
         {"\r\n  "}
         <h2 className="login-title">{"Sign in to attend"}</h2>
         {"\r\n  "}
-        <p className="login-sub">{"You need a GIIT account to register for events."}</p>
+        <p className="login-sub">{"You need a iResidency account to register for events."}</p>
         {"\r\n  "}
         <form className="login-form" id="attend-login-form">
           {"\r\n    "}
@@ -147,7 +147,7 @@ export default function EventsPage() {
           {"\r\n    "}
           <p>{"No account yet?"}</p>
           {"\r\n    "}
-          <Link className="btn ghost" href="/build" style={{ width: "100%", textAlign: "center", display: "block" }}>{"Create your GIIT account"}</Link>
+          <Link className="btn ghost" href="/build" style={{ width: "100%", textAlign: "center", display: "block" }}>{"Create your iResidency account"}</Link>
           {"\r\n  "}
         </div>
         {"\r\n"}
@@ -159,7 +159,7 @@ export default function EventsPage() {
           {"\r\n    "}
           <h1>{"Events"}</h1>
           {"\r\n    "}
-          <p>{"Demo days, workshops, founder meetups and community gatherings — happening at GIIT hubs and online."}</p>
+          <p>{"Demo days, workshops, founder meetups and community gatherings — happening at iResidency hubs and online."}</p>
           {"\r\n  "}
         </div>
         {"\r\n\r\n  "}
@@ -228,15 +228,15 @@ export default function EventsPage() {
                     <div className="mon">{"Feb"}</div>
                   </div>
                   {"\r\n            "}
-                  <div className="ev-time">{"2:00 PM · GIIT Hub, Nnewi"}</div>
+                  <div className="ev-time">{"2:00 PM · iResidency Hub, Nnewi"}</div>
                   {"\r\n          "}
                 </div>
                 {"\r\n          "}
                 <span className="ev-tag">{"Demo Day"}</span>
                 {"\r\n          "}
-                <div className="ev-title">{"GIIT Demo Day — February 2026"}</div>
+                <div className="ev-title">{"iResidency Demo Day — February 2026"}</div>
                 {"\r\n          "}
-                <p className="ev-desc">{"Five startups pitch live to a panel of investors. Feedback, connections and capital on the line. Open to all GIIT members and spectators."}</p>
+                <p className="ev-desc">{"Five startups pitch live to a panel of investors. Feedback, connections and capital on the line. Open to all iResidency members and spectators."}</p>
                 {"\r\n          "}
                 <div className="ev-meta">
                   <svg viewBox="0 0 24 24" fill="none">
@@ -340,7 +340,7 @@ export default function EventsPage() {
                     <div className="mon">{"Mar"}</div>
                   </div>
                   {"\r\n            "}
-                  <div className="ev-time">{"6:30 PM · GIIT Rooftop, Nnewi"}</div>
+                  <div className="ev-time">{"6:30 PM · iResidency Rooftop, Nnewi"}</div>
                   {"\r\n          "}
                 </div>
                 {"\r\n          "}
@@ -393,15 +393,15 @@ export default function EventsPage() {
                     <div className="mon">{"Mar"}</div>
                   </div>
                   {"\r\n            "}
-                  <div className="ev-time">{"3:00 PM · GIIT Hub, Enugu"}</div>
+                  <div className="ev-time">{"3:00 PM · iResidency Hub, Enugu"}</div>
                   {"\r\n          "}
                 </div>
                 {"\r\n          "}
                 <span className="ev-tag">{"Talk"}</span>
                 {"\r\n          "}
-                <div className="ev-title">{"From Zero to Revenue: Lessons from GIIT Founders"}</div>
+                <div className="ev-title">{"From Zero to Revenue: Lessons from iResidency Founders"}</div>
                 {"\r\n          "}
-                <p className="ev-desc">{"Three GIIT founders share what it actually takes to get from idea to paying customers — honest, unfiltered, practical."}</p>
+                <p className="ev-desc">{"Three iResidency founders share what it actually takes to get from idea to paying customers — honest, unfiltered, practical."}</p>
                 {"\r\n          "}
                 <div className="ev-meta">
                   <svg viewBox="0 0 24 24" fill="none">
