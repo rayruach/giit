@@ -36,7 +36,6 @@ const marketplaceLinks: MenuLink[] = [
 
 const talentLinks: MenuLink[] = [
   { href: "/hire", label: "Hire talent", description: "Find verified professionals and teams" },
-  { href: "/match", label: "Co-founder matching", description: "Match skills, goals and commitment" },
 ];
 
 const capitalLinks: MenuLink[] = [
@@ -47,7 +46,7 @@ const capitalLinks: MenuLink[] = [
 const communityLinks: MenuLink[] = [
   { href: "/community", label: "Members", description: "Groups, discussions and spotlights" },
   { href: "/events", label: "Events", description: "Meetups, workshops and demo days" },
-  { href: "/campus", label: "Hubs & locations", description: "Find GIIT hubs and visit information" },
+  { href: "/campus", label: "Campus", description: "Find campus guides and visit information" },
   { href: "/updates", label: "Updates", description: "News, releases and founder stories" },
 ];
 
